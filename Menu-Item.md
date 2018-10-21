@@ -21,7 +21,7 @@ To add fields to a menu item with the the [Administration Interface](https://git
 
 ## Usage through PHP
 
-The menu item location in Ultimate Fields is handled by the `Ultimate_Fields\Pro\Location\Menu_Item` class. In order to use it, you can either create the new location object manually or let the container do it for you.
+The menu item location in Ultimate Fields is handled by the `Ultimate_Fields\Location\Menu_Item` class. In order to use it, you can either create the new location object manually or let the container do it for you.
 
 The constructor of the class looks like this:
 
@@ -37,7 +37,7 @@ Create a new location by using the `new` keyword and assign it to the container 
 
 ```php
 use Ultimate_Fields\Container;
-use Ultimate_Fields\Pro\Location\Menu_Item;
+use Ultimate_Fields\Location\Menu_Item;
 
 $container = Container::create( 'menu-item-data' );
 

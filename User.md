@@ -15,7 +15,7 @@ To add fields to users with the the [Administration Interface](https://github.co
 
 ## Usage through PHP
 
-The user location in Ultimate Fields is handled by the `Ultimate_Fields\Pro\Location\User` class. In order to use it, you can either create the new location object manually or let the container do it for you.
+The user location in Ultimate Fields is handled by the `Ultimate_Fields\Location\User` class. In order to use it, you can either create the new location object manually or let the container do it for you.
 
 The constructor of the class looks like this:
 
@@ -33,7 +33,7 @@ Create a new location by using the `new` keyword and assign it to the container 
 
 ```php
 use Ultimate_Fields\Container;
-use Ultimate_Fields\Pro\Location\User;
+use Ultimate_Fields\Location\User;
 
 $container = Container::create( 'addresses' );
 
@@ -95,7 +95,7 @@ use the roles as the `roles` argument in the `$args` array or pass them to the `
 > [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations#mvie-rules)
 
 ```php
-use Ultimate_Fields\Pro\Location\User;
+use Ultimate_Fields\Location\User;
 
 // Show only for the editor
 $container->add_location( 'user', array(
@@ -119,7 +119,7 @@ you will see a checkbox, which enables showing fields there.
 you can use the `registration_form` argument or the `set_registration_form` method:
 
 ```php
-use Ultimate_Fields\Pro\Location\User;
+use Ultimate_Fields\Location\User;
 
 $container->add_location( 'user', array(
 	'registration_form' => true;

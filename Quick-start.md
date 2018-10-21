@@ -15,7 +15,7 @@ In this tutorial, we will create a new container container called "Post Data" an
 
 First things first. None of the steps below will work if the plugin is not installed & activated.
 
-If you have not installed Ultimate Fields or Ultimate Fields Pro yet, please make sure that you follow the instructions at [the Installation page](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installation) in order to do it. Ultimate Fields installs like any other plugin, while Ultimate Fields Pro comes as a .zip file.
+If you have not installed Ultimate Fields yet, please make sure that you follow the instructions at [the Installation page](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installation) in order to do it. Ultimate Fields installs like any other plugin.
 
 ## Locate the section in the back-end
 

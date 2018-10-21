@@ -1,6 +1,6 @@
 ## Intro
 
-It is in the name - fields are the core of Ultimate Fields. The plugin comes with up to 30 field types (including Ultimate Fields and Ultimate Fields Pro) out of the box and they allow you to do everything that you need.
+It is in the name - fields are the core of Ultimate Fields. The plugin comes with up to 30 field types out of the box and they allow you to do everything that you need.
 
 When you create fields, you need to add them to a container, which is the hub that will display them in the right place. Please make sure to read the [Container Settings](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings) article in order to understand how to create and set containers up.
 

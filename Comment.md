@@ -15,7 +15,7 @@ To add fields to comments with the the [Administration Interface](https://github
 
 ## Usage through PHP
 
-The comment location in Ultimate Fields is handled by the `Ultimate_Fields\Pro\Location\Comment` class. In order to use it, you can either create the new location object manually or let the container do it for you.
+The comment location in Ultimate Fields is handled by the `Ultimate_Fields\Location\Comment` class. In order to use it, you can either create the new location object manually or let the container do it for you.
 
 The constructor of the class looks like this:
 
@@ -31,7 +31,7 @@ Create a new location by using the `new` keyword and assign it to the container 
 
 ```php
 use Ultimate_Fields\Container;
-use Ultimate_Fields\Pro\Location\Comment;
+use Ultimate_Fields\Location\Comment;
 
 $container = Container::create( 'comment-settings' );
 

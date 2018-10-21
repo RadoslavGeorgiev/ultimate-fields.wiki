@@ -15,7 +15,7 @@ To add fields to the customizer with the the [Administration Interface](https://
 
 ## Usage through PHP
 
-The customizer location in Ultimate Fields is handled by the `Ultimate_Fields\Pro\Location\Customizer` class. In order to use it, you can either create the new location object manually or let the container do it for you.
+The customizer location in Ultimate Fields is handled by the `Ultimate_Fields\Location\Customizer` class. In order to use it, you can either create the new location object manually or let the container do it for you.
 
 The constructor of the class looks like this:
 
@@ -31,7 +31,7 @@ Create a new location by using the `new` keyword and assign it to the container 
 
 ```php
 use Ultimate_Fields\Container;
-use Ultimate_Fields\Pro\Location\Customizer;
+use Ultimate_Fields\Location\Customizer;
 
 $container = Container::create( 'theme-colors' );
 
@@ -88,7 +88,7 @@ $container->add_location( 'customizer', array(
 ));
 
 // Method
-$location = new Ultimate_Fields\Pro\Location\Customizer();
+$location = new Ultimate_Fields\Location\Customizer();
 $location->set_priority( 200 );
 ```
 

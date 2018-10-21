@@ -10,7 +10,7 @@ Below you can find an overview of the fields on the page.
 
 __Slug__ is the slug that the post type will be registered with. Later, it will be used for querying the posts of the post type, as well as the default URL rewrite rules.
 
-__Icon__ is the icon, which will be shown in the dashboard menu. If you are using Ultimate Fields Pro, you will be able to use the [Icon](docs/fields/icon) field to choose one. Otherwise, please enter the name of a dashicons icon, ex. `dashicons-book`.
+__Icon__ is the icon, which will be shown in the dashboard menu. 
 
 __Plural name__ and __Singular name__ will be used to generate the labels for the post type by replacing them in all needed strings. You may choose to __Fine-tune labels__ if you would like to enter specialized strings for any of them.
 

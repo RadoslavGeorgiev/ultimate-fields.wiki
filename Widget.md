@@ -18,7 +18,7 @@ To add fields to users with the the [Administration Interface](https://github.co
 
 ## Usage through PHP
 
-The user location in Ultimate Fields is handled by the `Ultimate_Fields\Pro\Location\Widget` class. In order to use it, you can either create the new location object manually or let the container do it for you.
+The user location in Ultimate Fields is handled by the `Ultimate_Fields\Location\Widget` class. In order to use it, you can either create the new location object manually or let the container do it for you.
 
 The constructor of the class looks like this:
 
@@ -37,7 +37,7 @@ Create a new location by using the `new` keyword and assign it to the container 
 
 ```php
 use Ultimate_Fields\Container;
-use Ultimate_Fields\Pro\Location\Widget;
+use Ultimate_Fields\Location\Widget;
 
 $container = Container::create( 'wysiwyg_widget' );
 

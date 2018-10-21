@@ -21,7 +21,7 @@ To add fields to users with the the [Administration Interface](https://github.co
 
 ## Usage through PHP
 
-The user location in Ultimate Fields is handled by the `Ultimate_Fields\Pro\Location\Shortcode` class. In order to use it, you can either create the new location object manually or let the container do it for you.
+The user location in Ultimate Fields is handled by the `Ultimate_Fields\Location\Shortcode` class. In order to use it, you can either create the new location object manually or let the container do it for you.
 
 The constructor of the class looks like this:
 
@@ -37,7 +37,7 @@ Create a new location by using the `new` keyword and assign it to the container 
 
 ```php
 use Ultimate_Fields\Container;
-use Ultimate_Fields\Pro\Location\Shortcode;
+use Ultimate_Fields\Location\Shortcode;
 
 $container = Container::create( 'quote' );
 
@@ -100,7 +100,7 @@ All three examples are equivalent:
 
 ```php
 use Ultimate_Fields\Container;
-use Ultimate_Fields\Pro\Location\Shortcode;
+use Ultimate_Fields\Location\Shortcode;
 
 // Use the container ID
 Container::create( 'quote' )->add_location( 'shortcode' );
@@ -142,7 +142,7 @@ Here is how you set the template in PHP:
 
 ```php
 use Ultimate_Fields\Container;
-use Ultimate_Fields\Pro\Location\Shortcode;
+use Ultimate_Fields\Location\Shortcode;
 
 $template = '<blockquote>
 	<div><%= text %></div>

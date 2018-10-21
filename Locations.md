@@ -53,14 +53,6 @@ $location = new Post_Type( 'page', array(
 $container->add_location( $location );
 ```
 
-If you are using an IDE editor like PhpStorm, you will probably prefer to use the third option. This way you would be able to enjoy proper type hinting for every location. However, please keep in mind that there a few limitations to using that:
-
-1. If you are using a location from Ultimate Fields Pro, you must remember to use the proper class (ex. `Ultimate_Fields\Pro\Location\Taxonomy`).
-2. Some classes may be overwritten by extensions and you wouldn't even know it. For example, Ultimate Fields Pro extends `Ultimate_Fields\Location\Post_Type` in `Ultimate_Fields\Pro\Location\Post_Type` while adding support for the Customizer.
-3. In case the extension (ex. Ultimate Fields Pro) is not active, the whole site might get broken.
-
-Therefore, even if you need to extract a location as a variable, please use `Location::create` rather than instantiating a new object., if possible.
-
 ## Available Classes
 
 These are the locations, available in Ultimate Fields, their keywords as well as their classes.
@@ -70,19 +62,16 @@ These are the locations, available in Ultimate Fields, their keywords as well as
 | __Ultimate Fields__     |              |                                           |                                             |
 | Post Type               | `post_type`  | `Ultimate_Fields\Location\Post_Type`      | `->add_location( 'post_type', 'page' )`     |
 | Options Page            | `options`    | `Ultimate_Fields\Location\Options`        | `->add_location( 'options' )`               |
-| __Ultimate Fields Pro__ |              |                                           |                                             |
-| Post Type               | `post_type`  | `Ultimate_Fields\Pro\Location\Post_Type`  | `->add_location( 'post_type', 'post' )`     |
-| Options Page            | `options`    | `Ultimate_Fields\Pro\Location\Options`    | `->add_location( 'options' )`               |
-| Taxonomy                | `taxonomy`   | `Ultimate_Fields\Pro\Location\Taxonomy`   | `->add_location( 'taxonomy', 'category' )`  |
-| Comment                 | `comment`    | `Ultimate_Fields\Pro\Location\Comment`    | `->add_location( 'comment' )`               |
-| User                    | `user`       | `Ultimate_Fields\Pro\Location\User`       | `->add_location( 'user' )`                  |
-| Widget                  | `widget`     | `Ultimate_Fields\Pro\Location\Widget`     | `->add_location( 'widget' )`                |
-| Shortcode               | `shortcode`  | `Ultimate_Fields\Pro\Location\Shortcode`  | `->add_location( 'shortcode' )`             |
-| Menu Item               | `menu_item`  | `Ultimate_Fields\Pro\Location\Menu_Item`  | `->add_location( 'menu_item' )`             |
-| Attachment              | `attachment` | `Ultimate_Fields\Pro\Location\Attachment` | `->add_location( 'attachment' )`            |
-| Customizer              | `customizer` | `Ultimate_Fields\Pro\Location\Customizer` | `->add_location( 'customizer' )`            |
-
-As you can see, Ultimate Fields Pro has upgraded classes for the post type and options page locations.
+| Post Type               | `post_type`  | `Ultimate_Fields\Location\Post_Type`  | `->add_location( 'post_type', 'post' )`     |
+| Options Page            | `options`    | `Ultimate_Fields\Location\Options`    | `->add_location( 'options' )`               |
+| Taxonomy                | `taxonomy`   | `Ultimate_Fields\Location\Taxonomy`   | `->add_location( 'taxonomy', 'category' )`  |
+| Comment                 | `comment`    | `Ultimate_Fields\Location\Comment`    | `->add_location( 'comment' )`               |
+| User                    | `user`       | `Ultimate_Fields\Location\User`       | `->add_location( 'user' )`                  |
+| Widget                  | `widget`     | `Ultimate_Fields\Location\Widget`     | `->add_location( 'widget' )`                |
+| Shortcode               | `shortcode`  | `Ultimate_Fields\Location\Shortcode`  | `->add_location( 'shortcode' )`             |
+| Menu Item               | `menu_item`  | `Ultimate_Fields\Location\Menu_Item`  | `->add_location( 'menu_item' )`             |
+| Attachment              | `attachment` | `Ultimate_Fields\Location\Attachment` | `->add_location( 'attachment' )`            |
+| Customizer              | `customizer` | `Ultimate_Fields\Location\Customizer` | `->add_location( 'customizer' )`            |
 
 ## Examples
 

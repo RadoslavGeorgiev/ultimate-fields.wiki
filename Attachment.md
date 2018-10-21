@@ -17,7 +17,7 @@ To add fields to attachments with the the [Administration Interface](https://git
 
 ## Usage through PHP
 
-The attachment location in Ultimate Fields is handled by the `Ultimate_Fields\Pro\Location\Attachment` class. In order to use it, you can either create the new location object manually or let the container do it for you.
+The attachment location in Ultimate Fields is handled by the `Ultimate_Fields\Location\Attachment` class. In order to use it, you can either create the new location object manually or let the container do it for you.
 
 The constructor of the class looks like this:
 
@@ -38,7 +38,7 @@ Create a new location by using the `new` keyword and assign it to the container 
 
 ```php
 use Ultimate_Fields\Container;
-use Ultimate_Fields\Pro\Location\Attachment;
+use Ultimate_Fields\Location\Attachment;
 
 $container = Container::create( 'attachment-data' );
 

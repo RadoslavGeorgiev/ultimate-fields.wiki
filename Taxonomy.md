@@ -18,7 +18,7 @@ To add fields to a taxonomy with the the [Administration Interface](https://gith
 
 ## Usage through PHP
 
-The taxonomy location in Ultimate Fields is handled by the `Ultimate_Fields\Pro\Location\Taxonomy` class. In order to use it, you can either create the new location object manually or let the container do it for you.
+The taxonomy location in Ultimate Fields is handled by the `Ultimate_Fields\Location\Taxonomy` class. In order to use it, you can either create the new location object manually or let the container do it for you.
 
 The constructor of the class looks like this:
 
@@ -37,7 +37,7 @@ Create a new location by using the `new` keyword and assign it to the container 
 
 ```php
 use Ultimate_Fields\Container;
-use Ultimate_Fields\Pro\Location\Taxonomy;
+use Ultimate_Fields\Location\Taxonomy;
 
 $container = Container::create( 'category-settings' );
 
@@ -102,7 +102,7 @@ use the checkboxes in the "Taxonomy" field of the location.
 you can use the the first parameter when creating the location or the `add_taxonomy` method later:
 
 ```php
-use Ultimate_Fields\Pro\Location\Taxonomy;
+use Ultimate_Fields\Location\Taxonomy;
 
 // Provide during initialization
 $container->add_location( 'taxonomy', 'category' );
@@ -139,7 +139,7 @@ You will automatically see a __Levels__ field once you have selected a hierarchi
 You can use the `levels` argument or the `set_levels` method:
 
 ```php
-use Ultimate_Fields\Pro\Location\Taxonomy;
+use Ultimate_Fields\Location\Taxonomy;
 
 // Show on the second and third level
 $container->add_location( 'taxonomy', 'category', array(
@@ -173,7 +173,7 @@ You can use the `terms` and `parents` arguments int he `$args` array or the `set
 
 ```php
 <?php
-use Ultimate_Fields\Pro\Location\Taxonomy;
+use Ultimate_Fields\Location\Taxonomy;
 
 // Show on particular terms
 $container->add_location( 'taxonomy', 'category', array(
