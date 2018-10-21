@@ -149,6 +149,26 @@ The JSON Synchronization feature allows Ultimate Fields to cache your containers
 
 Ultimate Fields plays nicely with the WordPress SEO plugin in order to include custom content in the SEO score.
 
+## Ultimate Post Types
+
+Ultimate Post Types lets you create custom post types and custom taxonomies from the dashboard without wiriting a line of code.
+
+#### [Overview](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Ultimate-Post-Types)
+
+Read about the nature of Ultimate Post Types and what it does.
+
+#### [Creating a Post Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-Post-Type)
+
+Learn how to create a new custom post type with UPT.
+
+#### [Creating a Taxonomy](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-Taxonomy)
+
+Learn how to create a new custom taxonomy with UPT.
+
+#### [Exporting post types and taxonomies](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Exporting-post-types-and-taxonomies)
+
+Post types and taxonomies can be exported and imported, just like containers.
+
 ## Functions and API
 
 #### [Overview](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Functions-and-API)

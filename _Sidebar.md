@@ -67,6 +67,13 @@ __Features__
 - [JSON Synchronization](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/JSON-Synchronization)
 - [Yoast SEO](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Yoast-SEO)
 
+__Ultimate Post Types__
+
+- [Overview](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Ultimate-Post-Types)
+- [Creating a Post Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-Post-Type)
+- [Creating a Taxonomy](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-Taxonomy)
+- [Exporting post types and taxonomies](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Exporting-post-types-and-taxonomies)
+
 __Functions and API__
 
 - [Overview](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Functions-and-API)
