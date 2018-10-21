@@ -1,5 +1,3 @@
-# Time
-
 ## Purpose
 
 The Time field allows users to pick a a time through a jQuery datepicker plugin.

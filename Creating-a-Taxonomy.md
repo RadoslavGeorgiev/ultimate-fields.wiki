@@ -1,5 +1,3 @@
-# Creating a Taxonomy
-
 ## Intro
 
 You can create a new taxonomy by navigating to __Ultimate Fields__ &raquo; __Taxonomies__ in the admin and clicking the "Add Taxonomy" button.

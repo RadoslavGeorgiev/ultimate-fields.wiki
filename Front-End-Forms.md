@@ -1,5 +1,3 @@
-# Front-End Forms
-
 ## Purpose
 
 Front-end forms allow you to display back-end fields in the front-end. Because of their internal mechanism, front-end forms will only display containers, which are already available in the back-end. This makes them very useful for front-end editing, however they are not recommended for usage as contact forms.

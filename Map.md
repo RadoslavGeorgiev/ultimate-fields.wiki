@@ -1,5 +1,3 @@
-# Map
-
 ## Purpose
 
 The Map field uses a Google Maps map with a search-bar, which allows the visual selection of locations.

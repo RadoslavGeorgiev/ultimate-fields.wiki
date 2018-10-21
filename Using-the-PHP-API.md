@@ -1,5 +1,3 @@
-# Using the PHP API
-
 ## Overview
 
 In Ultimate Fields you can create a container and add fields to it both through the [administration interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface) (the "Ultimate Fields" section in the back-end) and through the PHP API.

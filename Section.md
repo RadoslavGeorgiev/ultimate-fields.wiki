@@ -1,5 +1,3 @@
-# Section
-
 ## Purpose
 
 Sections allow you to visually separate fields by their purpose.

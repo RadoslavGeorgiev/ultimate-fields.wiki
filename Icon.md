@@ -1,5 +1,3 @@
-# Icon
-
 ## Purpose
 
 The Icon field in Ultimate Fields allows the selection of a font-based icon from Font Awesome, Dashicons or a custom set of yours.

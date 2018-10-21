@@ -1,5 +1,3 @@
-# Using field values
-
 ## Overview
 
 As well as providing a well-structured API for creating containers and fields, Ultimate Fields provides clean and simple to use functions for getting and updating values. All of those functions are stored in `core/api.php` and are thoroughly documented.

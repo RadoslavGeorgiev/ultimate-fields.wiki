@@ -1,5 +1,3 @@
-# REST API
-
 ## Overview
 
 Starting with Ultimate Fields 2, the plugin can automatically add data to the [WordPress REST API](http://v2.wp-api.org/).

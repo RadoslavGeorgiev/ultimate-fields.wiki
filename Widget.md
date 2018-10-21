@@ -1,5 +1,3 @@
-# Widget
-
 ## Intro
 
 Widgets in WordPress allow you to populate sidebars in order to display similarly structured data in multiple places on your website.

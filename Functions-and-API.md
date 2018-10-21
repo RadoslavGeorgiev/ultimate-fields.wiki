@@ -1,5 +1,3 @@
-# Functions and API
-
 Ultimate Fields comes with an extensive PHP API, which consists of various classes and functions.
 
 

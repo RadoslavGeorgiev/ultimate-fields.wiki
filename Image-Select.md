@@ -1,5 +1,3 @@
-# Image Select
-
 ## Purpose
 
 The Image Select field allows users to visually select an option.

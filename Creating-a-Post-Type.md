@@ -1,5 +1,3 @@
-# Creating a Post Type
-
 ## Intro
 
 You can create a new post type by navigating to __Ultimate Fields__ &raquo; __Post Types__ in the admin.

@@ -1,5 +1,3 @@
-# WP Objects
-
 ## Purpose
 
 The WP Objects field extends the [WP Object](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object) field by allowing editors to select more than one object.

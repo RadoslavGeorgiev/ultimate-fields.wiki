@@ -1,5 +1,3 @@
-# Link
-
 ## Purpose
 
 The Link builds on top of the [WP_Object](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object) field, which allows editors to select various types of objects. In addition to that, in the Link field, editors may also simply enter a custom URL instead of selecting an object.

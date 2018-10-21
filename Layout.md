@@ -1,5 +1,3 @@
-# Layout
-
 ## Purpose
 
 The Layout field builds on top of the [Repeater](docs_fields/repeater) field and adds the concept of columns. By doing so the field allows you to create groups of sub-fields, which can be used to define a flexible-column layout.

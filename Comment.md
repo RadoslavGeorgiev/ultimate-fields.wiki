@@ -1,5 +1,3 @@
-# Comment
-
 ## Intro
 
 Ultimate Fields allows you to add additional fields to your comments.

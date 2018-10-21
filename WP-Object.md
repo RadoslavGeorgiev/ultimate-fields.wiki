@@ -1,5 +1,3 @@
-# WP Object
-
 ## Purpose
 
 The WP Object field is one of the most powerful fields in Ultimate Fields. It allows users to select an object from a variety of available types. It is also extended by the [WP Objects Field](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Objects), which allows the selection of multiple objects simultaneously.

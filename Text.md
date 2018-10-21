@@ -1,5 +1,3 @@
-# Text
-
 ## Purpose
 
 Text fields are probably the most common type of fields that you will use.

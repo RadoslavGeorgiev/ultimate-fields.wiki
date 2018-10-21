@@ -1,5 +1,3 @@
-# Embed
-
 ## Purpose
 
 The Embed field uses the `wp_oembed_get` function to let users enter the URL of an embeddable object and preview it.

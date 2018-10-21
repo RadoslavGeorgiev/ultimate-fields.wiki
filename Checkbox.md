@@ -1,5 +1,3 @@
-# Checkbox
-
 ## Purpose
 
 The checkbox field in Ultimate Fields displays an HTML checkbox field. You can enable the usage of custom CSS in order to stylize it.

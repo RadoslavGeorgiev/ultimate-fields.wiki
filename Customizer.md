@@ -1,5 +1,3 @@
-# Customizer
-
 ## Intro
 
 Ultimate fields makes [Adding fields to the Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer) a piece of cake. Multiple locations in the plugin can not only show their fields in a standard place (ex. a meta box for the Post Type location), but can also display those fields in the customizer.

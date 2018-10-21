@@ -1,5 +1,3 @@
-# DateTime
-
 ## Purpose
 
 The DateTime field allows users to pick a date and a time through a jQuery datepicker plugin.

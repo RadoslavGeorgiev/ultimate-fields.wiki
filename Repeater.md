@@ -1,5 +1,3 @@
-# Repeater
-
 ## Purpose
 
 The Repeater field allows you to create repeatable sets of nested fields. Here are some of the highlights:

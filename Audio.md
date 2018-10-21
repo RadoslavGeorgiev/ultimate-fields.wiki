@@ -1,5 +1,3 @@
-# Audio
-
 ## Purpose
 
 The Audio field builds on top of the [File Field](docs/field/file) and allows users to select multiple audio files for a single player.

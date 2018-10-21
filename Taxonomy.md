@@ -1,5 +1,3 @@
-# Taxonomy
-
 ## Intro
 
 [Taxonomies](https://codex.wordpress.org/Taxonomies) in WordPress are ways to categorize posts from post types. WordPress comes with a couple of built-in taxonomies: (__Categories__, which are a hierarchical taxonomy and __Tags__, which are a non-hierarchical taxonomy).  You can also register [Custom Taxonomies](https://codex.wordpress.org/Taxonomies#Custom_Taxonomies) for any post type.

@@ -1,140 +1,140 @@
-[Yoast-SEO.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Yoast-SEO.md)
+[Yoast-SEO](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Yoast-SEO)
 
-[Creating-a-Post-Type.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-Post-Type.md)
+[Creating-a-Post-Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-Post-Type)
 
-[Creating-a-Taxonomy.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-Taxonomy.md)
+[Creating-a-Taxonomy](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-Taxonomy)
 
-[Adding-a-filter-to-the-Object-field.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-a-filter-to-the-Object-field.md)
+[Adding-a-filter-to-the-Object-field](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-a-filter-to-the-Object-field)
 
-[Conditional-Logic.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Conditional-Logic.md)
+[Conditional-Logic](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Conditional-Logic)
 
-[Creating-a-custom-widget.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-custom-widget.md)
+[Creating-a-custom-widget](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-custom-widget)
 
-[Features.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Features.md)
+[Features](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Features)
 
-[Administration-columns.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-columns.md)
+[Administration-columns](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-columns)
 
-[Adding-fields-to-the-Customizer.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer.md)
+[Adding-fields-to-the-Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer)
 
-[Datastores.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Datastores.md)
+[Datastores](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Datastores)
 
-[Using-the-PHP-API.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API.md)
+[Using-the-PHP-API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API)
 
-[Message.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Message.md)
+[Message](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Message)
 
-[Tab.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Tab.md)
+[Tab](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Tab)
 
-[Section.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Section.md)
+[Section](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Section)
 
-[Layout.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Layout.md)
+[Layout](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Layout)
 
-[Repeater.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Repeater.md)
+[Repeater](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Repeater)
 
-[Complex.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Complex.md)
+[Complex](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Complex)
 
-[Sidebar.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Sidebar.md)
+[Sidebar](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Sidebar)
 
-[Number.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Number.md)
+[Number](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Number)
 
-[Embed.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Embed.md)
+[Embed](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Embed)
 
-[Map.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Map.md)
+[Map](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Map)
 
-[Icon.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Icon.md)
+[Icon](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Icon)
 
-[Font.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Font.md)
+[Font](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Font)
 
-[Time.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Time.md)
+[Time](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Time)
 
-[DateTime.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/DateTime.md)
+[DateTime](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/DateTime)
 
-[Date.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Date.md)
+[Date](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Date)
 
-[Color.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Color.md)
+[Color](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Color)
 
-[Link.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Link.md)
+[Link](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Link)
 
-[WP-Objects.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Objects.md)
+[WP-Objects](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Objects)
 
-[WP-Object.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object.md)
+[WP-Object](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object)
 
-[Gallery.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Gallery.md)
+[Gallery](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Gallery)
 
-[Video.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Video.md)
+[Video](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Video)
 
-[Audio.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Audio.md)
+[Audio](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Audio)
 
-[Image.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Image.md)
+[Image](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Image)
 
-[File.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/File.md)
+[File](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/File)
 
-[Image-Select.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Image-Select.md)
+[Image-Select](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Image-Select)
 
-[Multiselect.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Multiselect.md)
+[Multiselect](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Multiselect)
 
-[Select.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Select.md)
+[Select](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Select)
 
-[Checkbox.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Checkbox.md)
+[Checkbox](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Checkbox)
 
-[Password.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Password.md)
+[Password](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Password)
 
-[WYSIWYG.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WYSIWYG.md)
+[WYSIWYG](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WYSIWYG)
 
-[Textarea.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Textarea.md)
+[Textarea](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Textarea)
 
-[Text.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Text.md)
+[Text](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Text)
 
-[Front-End-Forms.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Front-End-Forms.md)
+[Front-End-Forms](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Front-End-Forms)
 
-[Using-field-values.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values.md)
+[Using-field-values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values)
 
-[REST-API.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/REST-API.md)
+[REST-API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/REST-API)
 
-[Class-structure-and-logic.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Class-structure-and-logic.md)
+[Class-structure-and-logic](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Class-structure-and-logic)
 
-[Container-Settings.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings.md)
+[Container-Settings](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings)
 
-[Quick-start.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Quick-start.md)
+[Quick-start](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Quick-start)
 
-[Installing-Ultimate-Fields-Pro.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installing-Ultimate-Fields-Pro.md)
+[Installing-Ultimate-Fields-Pro](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installing-Ultimate-Fields-Pro)
 
-[Import-and-Export.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Import-and-Export.md)
+[Import-and-Export](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Import-and-Export)
 
-[JSON-Synchronization.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/JSON-Synchronization.md)
+[JSON-Synchronization](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/JSON-Synchronization)
 
-[Exporting-post-types-and-taxonomies.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Exporting-post-types-and-taxonomies.md)
+[Exporting-post-types-and-taxonomies](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Exporting-post-types-and-taxonomies)
 
-[Customizer.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Customizer.md)
+[Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Customizer)
 
-[Attachment.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Attachment.md)
+[Attachment](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Attachment)
 
-[Menu-Item.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Menu-Item.md)
+[Menu-Item](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Menu-Item)
 
-[Shortcode.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Shortcode.md)
+[Shortcode](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Shortcode)
 
-[Widget.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Widget.md)
+[Widget](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Widget)
 
-[User.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/User.md)
+[User](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/User)
 
-[Comment.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Comment.md)
+[Comment](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Comment)
 
-[Taxonomy.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Taxonomy.md)
+[Taxonomy](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Taxonomy)
 
-[Post-Type.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Post-Type.md)
+[Post-Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Post-Type)
 
-[Administration-interface.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md)
+[Administration-interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface)
 
-[Installation.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installation.md)
+[Installation](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installation)
 
-[Tutorials.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Tutorials.md)
+[Tutorials](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Tutorials)
 
-[Functions-and-API.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Functions-and-API.md)
+[Functions-and-API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Functions-and-API)
 
-[Ultimate-Post-Types.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Ultimate-Post-Types.md)
+[Ultimate-Post-Types](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Ultimate-Post-Types)
 
-[Fields.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Fields.md)
+[Fields](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Fields)
 
-[Options-Page.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Options-Page.md)
+[Options-Page](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Options-Page)
 
-[Locations.md](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations.md)
+[Locations](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations)
 

@@ -1,5 +1,3 @@
-# Menu Item
-
 ## Intro
 
 To allow users to edit and manually adjust their menus, WordPress provides the [Menu](https://codex.wordpress.org/WordPress_Menu_User_Guide) feature. It allows users to:

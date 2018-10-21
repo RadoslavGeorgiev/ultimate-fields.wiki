@@ -1,5 +1,3 @@
-# Video
-
 ## Purpose
 
 The video field allows users to select all elements, needed for an HTML5 video tag, including:

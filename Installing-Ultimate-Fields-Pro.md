@@ -1,5 +1,3 @@
-# Installing Ultimate Fields Pro
-
 ## Overview
 
 Thank you for purchasing Ultimate Fields Pro! Now it is time to install the plugin and experience the most powerful editing experience, available in WordPress!

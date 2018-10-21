@@ -1,5 +1,3 @@
-# Gallery
-
 ## Purpose
 
 The Gallery field allows users to select a collection of images.

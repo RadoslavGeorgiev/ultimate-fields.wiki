@@ -1,5 +1,3 @@
-# JSON Synchronization
-
 ## Purpose
 
 Creating containers through the [administration interface](docs/quick-start/administration-interface) normally saves them in the database. This method is convenient when working on a project locally, but also imposes some issues:

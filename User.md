@@ -1,5 +1,3 @@
-# User
-
 ## Intro
 
 The __User__ location allows you to associate containers with WordPress users.

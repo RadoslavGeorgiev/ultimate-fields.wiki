@@ -1,5 +1,3 @@
-# Select
-
 ## Purpose
 
 Select fields allow users to choose a single option amongst a set of many.

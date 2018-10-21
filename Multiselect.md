@@ -1,5 +1,3 @@
-# Multiselect
-
 ## Purpose
 
 The Multiselect field in Ultimate Fields builds on top of the select field while allowing users to select multiple options. Because of this, there are changes in the inputs of the field:

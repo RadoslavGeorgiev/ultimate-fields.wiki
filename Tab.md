@@ -1,5 +1,3 @@
-# Tab
-
 ## Purpose
 
 Tabs allow you to group the fields in your container and only show the fields, which belong to the current tab.

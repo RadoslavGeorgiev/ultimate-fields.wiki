@@ -1,5 +1,3 @@
-# Number
-
 ## Purpose
 
 The Number field uses an HTML 5 number input. Additionally, a jQuery UI slider can be enabled.

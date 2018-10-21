@@ -1,5 +1,3 @@
-# Image
-
 ## Purpose
 
 The Image field builds on top of the [File field](docs/field/file) and only allows the selection of images.

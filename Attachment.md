@@ -1,5 +1,3 @@
-# Attachment
-
 ## Intro
 
 Internally all user-uploaded files in WordPress are called Attachments.

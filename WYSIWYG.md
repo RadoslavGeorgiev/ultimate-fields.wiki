@@ -1,5 +1,3 @@
-# WYSIWYG
-
 ## Purpose
 
 The WYSIWYG (What You See Is What You Get) field extends the [Textarea](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Textarea) field and allows editors to enter rich-text content.

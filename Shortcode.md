@@ -1,5 +1,3 @@
-# Shortcode
-
 ## Intro
 
 Ultimate Fields allows you to create custom shortcodes. [Shortcodes](https://codex.wordpress.org/Shortcode_API) are small macros, which you can add to a post's content, which are replaced by actual markup when the content is being displayed.

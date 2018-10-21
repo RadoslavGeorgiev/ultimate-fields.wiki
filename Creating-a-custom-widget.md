@@ -1,5 +1,3 @@
-# Creating a custom widget
-
 ## Overview
 
 The [Widget location](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Widget) only works with existing widgets, but if you want to create a new widget and use the location to add fields to it, it is still fairly easy to do so. In this tutorial we will create a new __Accordion__ widget, which will display a few text areas and allow users to switch between them.

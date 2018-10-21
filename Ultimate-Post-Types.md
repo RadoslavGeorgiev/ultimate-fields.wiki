@@ -1,5 +1,3 @@
-# Ultimate Post Types
-
 ## Intro
 
 Ultimate Post Types is an extension of Ultimate Fields, which lets you create custom post types and custom taxonomies in the UI.

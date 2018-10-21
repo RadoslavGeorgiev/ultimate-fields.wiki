@@ -1,5 +1,3 @@
-# Complex
-
 ## Purpose
 
 The Complex field allows you to group multiple simple fields within a single field. This gives you the flexibility to to:

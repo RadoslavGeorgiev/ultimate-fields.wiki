@@ -1,5 +1,3 @@
-# Quick start
-
 ## Overview
 
 Ultimate Fields allows you to add fields to the back-end of WordPress and display their values in the front-end.

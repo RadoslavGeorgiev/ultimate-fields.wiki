@@ -1,5 +1,3 @@
-# Conditional Logic
-
 ## Intro
 
 Conditional Logic allows you to hide and show fields based on the values of other fields in the same context. For example, you may want to only show the "Background Image" field when the "Use background" checkbox has been checked.

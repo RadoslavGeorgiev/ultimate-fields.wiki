@@ -1,5 +1,3 @@
-# Administration columns
-
 ## Intro
 
 Some of the locations of Ultimate Fields allow you to add additional columns to the listings of the types they are associated with.

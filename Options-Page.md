@@ -1,5 +1,3 @@
-# Options Page
-
 ## Intro
 
 Sometimes when using WordPress, you need to add some additional global website settings. In those cases you need to create a new settings page, where your users adjut their preferences.

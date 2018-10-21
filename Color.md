@@ -1,5 +1,3 @@
-# Color
-
 ## Purpose
 
 The Color field allows users to select a color through the [Iris](http://automattic.github.io/Iris/) color picker.

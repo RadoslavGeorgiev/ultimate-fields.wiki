@@ -1,5 +1,3 @@
-# Date
-
 ## Purpose
 
 The Date, Date-Time & Time fields allow users to pick a date/time through a jQuery date-picker.

@@ -1,5 +1,3 @@
-# Adding fields to the Customizer
-
 ## Intro
 
 WordPress 3.4 introduced one of the biggest new features in years - the Customizer. It allows users to adjust the settings of their WordPress site through an interface, which shows a preview of the website and all changes are immediately applied in that preview.

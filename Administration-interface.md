@@ -1,5 +1,3 @@
-# Administration interface
-
 Ultimate Fields comes with an awesome administration interface out of the box. It lets you create new containers, add fields to them, manage location rules and fine-tune their appearance. In the most intuitive way to learn and use Ultimate Fields.
 
 ![admin-interface](images/admin-interface.png)

@@ -1,5 +1,3 @@
-# Exporting post types and taxonomies
-
 ## Intro
 
 Post types and Taxonomies from Ultimate Post Types can be exported and imported back the same way as [Containers](docs/features/import-and-export).

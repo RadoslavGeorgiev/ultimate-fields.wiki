@@ -1,5 +1,3 @@
-# Import and Export
-
 ## Purpose
 
 The administration interface of Ultimate Fields allows you to export and import containers (as well as Post Types and Taxonomies in Ultimate Post Types), which you have createted as both JSON files and PHP scripts.

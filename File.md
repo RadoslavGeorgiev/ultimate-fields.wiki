@@ -1,5 +1,3 @@
-# File
-
 ## Purpose
 
 The File field allows the selection of any type of attachments in WordPress. It allows the selection of files through the media popup.

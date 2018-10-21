@@ -1,5 +1,3 @@
-# Locations
-
 ## Intro
 
 When you are creating fields in Ultimate Fields, you have to assign them to a container. In order to display the fields in the right place, as well as the container, you need to assign the appropriate location(s) to that container.

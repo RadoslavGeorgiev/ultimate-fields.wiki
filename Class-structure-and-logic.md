@@ -1,5 +1,3 @@
-# Class structure and logic
-
 ## General overview
 
 Ultimate Fields uses a sophisticated class hierarchy. The more important classes in the plugin are:

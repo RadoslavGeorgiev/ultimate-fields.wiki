@@ -1,5 +1,3 @@
-# Font
-
 ## Purpose
 
 The Font field loads and displays fonts from the [Google Font Library](https://fonts.google.com/) and allows users to preview and select them.

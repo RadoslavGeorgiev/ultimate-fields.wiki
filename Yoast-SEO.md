@@ -1,5 +1,3 @@
-# Yoast SEO
-
 ## Intro
 
 Ultimate Fields has native support for the [Yoast SEO](https://wordpress.org/plugins/wordpress-seo/) plugin. The integration allows Ultimate Fields to forward field values to Yoast SEO in order for them to be included in the SEO score.

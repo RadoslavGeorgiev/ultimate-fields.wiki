@@ -1,5 +1,3 @@
-# Container Settings
-
 ## Overview
 
 Containers in Ultimate Fields are used for grouping fields together and showing them in various locations through the WordPress back- & front-end. An important thing to keep in mind is that containers can be both top-level elements, as well as nested items. Here are some examples of containers:

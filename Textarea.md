@@ -1,5 +1,3 @@
-# Textarea
-
 ## Purpose
 
 The textarea field lets your users enter multi-line text content.

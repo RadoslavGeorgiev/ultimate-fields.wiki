@@ -1,5 +1,3 @@
-# Adding a filter to the Object field
-
 ## Intro
 
 You can also change the available filters by using the `uf.object.filters` filter. It receives an existing array of filters and the actual field as parameters. The format of the filters array looks like this:

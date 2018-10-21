@@ -1,5 +1,3 @@
-# Post Type
-
 ## Intro
 
 [Post Types](https://codex.wordpress.org/Post_Types) are one of the main data types in WordPress and the "Post Type" location allows you to associate fields with them. If you are not familiar with post types, please read the [Codex Article](https://codex.wordpress.org/Post_Types) about them. Some of the built-in examples for post types in WordPress include Pages and Posts.

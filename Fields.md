@@ -1,5 +1,3 @@
-# Fields
-
 ## Intro
 
 It is in the name - fields are the core of Ultimate Fields. The plugin comes with up to 30 field types (including Ultimate Fields and Ultimate Fields Pro) out of the box and they allow you to do everything that you need.

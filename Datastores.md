@@ -1,5 +1,3 @@
-# Datastores
-
 ## Intro
 
 Datastores are the link between containers, fields and the database. You can read more about the mechanism in the [Class structure and logic](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Class-structure-and-logic) article, which summarizes how the classes in Ultimate Fields interact with each-other, but the summary is included in this article.

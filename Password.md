@@ -1,5 +1,3 @@
-# Password
-
 ## Purpose
 
 Password fields are similar to the text field (including in their option), but allow users to enter non-visible passwords.

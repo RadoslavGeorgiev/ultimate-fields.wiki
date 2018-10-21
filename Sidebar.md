@@ -1,5 +1,3 @@
-# Sidebar
-
 ## Purpose
 
 The Sidebar field allows your users to select a sidebar.

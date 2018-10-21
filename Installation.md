@@ -1,5 +1,3 @@
-# Installation
-
 ## As a standard WordPress Plugin
 
 
