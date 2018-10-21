@@ -10,8 +10,6 @@
 
 [Creating-a-custom-widget](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-custom-widget)
 
-[Features](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Features)
-
 [Administration-columns](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-columns)
 
 [Adding-fields-to-the-Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer)
@@ -125,8 +123,6 @@
 [Administration-interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface)
 
 [Installation](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installation)
-
-[Tutorials](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Tutorials)
 
 [Functions-and-API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Functions-and-API)
 
