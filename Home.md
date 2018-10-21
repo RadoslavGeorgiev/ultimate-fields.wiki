@@ -1,136 +1,171 @@
-[Yoast-SEO](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Yoast-SEO)
+## Quick start
 
-[Creating-a-Post-Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-Post-Type)
+Explore the basic principles of Ultimate Fields and familiarize yourself with the core concepts.
 
-[Creating-a-Taxonomy](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-Taxonomy)
+#### [Creating fields and using their values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Quick-start)
 
-[Adding-a-filter-to-the-Object-field](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-a-filter-to-the-Object-field)
+Go all the way from zero to hero: Install Ultimate Fields, create your first container, associate it with a location and add fields to it.
 
-[Conditional-Logic](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Conditional-Logic)
+#### [Installation](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installation)
 
-[Creating-a-custom-widget](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-custom-widget)
+Ultimate Fields can be installed both as a regular plugin through your dashboard and as a Composer package.
 
-[Administration-columns](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-columns)
+#### [Installing Ultimate Fields Pro](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installing-Ultimate-Fields-Pro)
 
-[Adding-fields-to-the-Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer)
+Purchasing Ultimate Fields Pro entitles you to a license key for automatic updates. Learn how to install and use it.
 
-[Datastores](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Datastores)
+#### [Administration interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface)
 
-[Using-the-PHP-API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API)
+Learn all about the administration interface (UI) of Ultimate FIelds, which allows you to create fields and containers without having code them.
 
-[Message](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Message)
+#### [Using the PHP API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API)
 
-[Tab](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Tab)
+If you prefer not to use the administration interface for creating fields and containers, the PHP API allows you to code them in an even more flexible way.
 
-[Section](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Section)
+#### [Container Settings](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings)
 
-[Layout](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Layout)
+Containers have various settings like their titles, descriptions layouts and more. Explore both their meaning through the UI and their usage through PHP.
 
-[Repeater](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Repeater)
+## Locations
 
-[Complex](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Complex)
+Locations allow you to display fields in various locations throughout and outside the WordPress administration area.
 
-[Sidebar](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Sidebar)
+This chapter explains how locations work and the available options and methods for each of them.
 
-[Number](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Number)
+#### [Overview & Usage](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations)
 
-[Embed](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Embed)
+Learn how to create locations, add them to containers and manipulate them, as well as the internal mechanics behind locations.
 
-[Map](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Map)
+#### [Post Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Post-Type)
 
-[Icon](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Icon)
+Associate fields with Posts, Pages and all Custom Post Types in WordPress through the Post Type location
 
-[Font](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Font)
+#### [Options Page](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Options-Page)
 
-[Time](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Time)
+Options Pages allow you to add pages to your administration area for global website settings.
 
-[DateTime](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/DateTime)
+#### [Taxonomy](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Taxonomy)
 
-[Date](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Date)
+Add fields to your categories, tags and custom taxonomies
 
-[Color](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Color)
+#### [Comment](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Comment)
 
-[Link](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Link)
+Add fields to comments - they are even filterable by status!
 
-[WP-Objects](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Objects)
+#### [User](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/User)
 
-[WP-Object](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object)
+Now you can add additional fields to user profiles and even show those fields in the registration form.
 
-[Gallery](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Gallery)
+#### [Widget](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Widget)
 
-[Video](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Video)
+Associate a container with one or more of your widgets for additional settings. Works even in the Customzer!
 
-[Audio](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Audio)
+#### [Shortcode](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Shortcode)
 
-[Image](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Image)
+Add UI to your shorcodes: this location turns containers into custom shortcodes, available through the media popup.
 
-[File](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/File)
+#### [Menu Item](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Menu-Item)
 
-[Image-Select](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Image-Select)
+Bring your menus back to life with colorful navigations, icons and even make them Mega Menus with custom content.
 
-[Multiselect](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Multiselect)
+#### [Attachment](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Attachment)
 
-[Select](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Select)
+All uploaded files in WordPress (including images) are called attachments and now you can add custom fields to them.
 
-[Checkbox](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Checkbox)
+#### [Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Customizer)
 
-[Password](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Password)
+The Customizer is one of the highlights of WordPress in the last years and Ultimate Fields brings it to the next level.
 
-[WYSIWYG](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WYSIWYG)
+## Fields
 
-[Textarea](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Textarea)
+Fields are the core of Ultimate Fields and in this chapter you will learn how to create them, the available types and how to use them.
 
-[Text](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Text)
+- [Fields](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Fields)
+- [Text](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Text)
+- [Textarea](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Textarea)
+- [WYSIWYG](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WYSIWYG)
+- [Password](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Password)
+- [Checkbox](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Checkbox)
+- [Select](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Select)
+- [Multiselect](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Multiselect)
+- [Image Select](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Image-Select)
+- [File](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/File)
+- [Image](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Image)
+- [Audio](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Audio)
+- [Video](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Video)
+- [Gallery](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Gallery)
+- [WP Object](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object)
+- [WP Objects](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Objects)
+- [Link](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Link)
+- [Date](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Date)
+- [DateTime](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/DateTime)
+- [Time](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Time)
+- [Color](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Color)
+- [Font](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Font)
+- [Icon](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Icon)
+- [Map](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Map)
+- [Embed](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Embed)
+- [Number](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Number)
+- [Sidebar](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Sidebar)
+- [Complex](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Complex)
+- [Repeater](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Repeater)
+- [Layout](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Layout)
+- [Section](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Section)
+- [Tab](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Tab)
+- [Message](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Message)
 
-[Front-End-Forms](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Front-End-Forms)
 
-[Using-field-values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values)
+## Features
 
-[REST-API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/REST-API)
+Ultimate Fields comes with a lot of  features, which are common across various locations or globally available.
 
-[Class-structure-and-logic](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Class-structure-and-logic)
+#### [Adding fields to the Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer)
 
-[Container-Settings](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings)
+Learn how to add fields to the customizer for options, post types, taxonomies and users! The new version of Ultimate Fields makes it a piece of cake.
 
-[Quick-start](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Quick-start)
+#### [Conditional Logic](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Conditional-Logic)
 
-[Installing-Ultimate-Fields-Pro](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installing-Ultimate-Fields-Pro)
+Using conditional logic allows you to show and hide fields based on the values of other fields in the same context. It even works with fields on different levels!
 
-[Import-and-Export](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Import-and-Export)
+#### [Front-End Forms](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Front-End-Forms)
 
-[JSON-Synchronization](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/JSON-Synchronization)
+You can get your fields and containers out of the limits of the administration area with front-end forms.
 
-[Exporting-post-types-and-taxonomies](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Exporting-post-types-and-taxonomies)
+By using a couple of functions, you can display the same fields that you already have in the back-end in the front-end and allow users to edit content without needing to have access to the back-end.
 
-[Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Customizer)
+#### [Administration columns](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-columns)
 
-[Attachment](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Attachment)
+Do you need to add columns to the listing of a post type, taxonomy or users? The Administration Columns feature lets you do it quickly and easily.
 
-[Menu-Item](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Menu-Item)
+#### [Import and Export](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Import-and-Export)
 
-[Shortcode](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Shortcode)
+Importing and exporting containers allows you to back them up, migrate them between different servers or move them to your PHP files.
 
-[Widget](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Widget)
+#### [REST API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/REST-API)
 
-[User](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/User)
+The REST API lets WordPress act as a REST server. With Ultimate Fields you can add additional fields  to the API with just a few clicks/arguments.
 
-[Comment](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Comment)
+#### [JSON Synchronization](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/JSON-Synchronization)
 
-[Taxonomy](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Taxonomy)
+The JSON Synchronization feature allows Ultimate Fields to cache your containers as JSON files in your theme in order to make them portable and speed your website up.
 
-[Post-Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Post-Type)
+#### [Yoast SEO](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Yoast-SEO)
 
-[Administration-interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface)
+Ultimate Fields plays nicely with the WordPress SEO plugin in order to include custom content in the SEO score.
 
-[Installation](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installation)
+## Functions and API
 
-[Functions-and-API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Functions-and-API)
+#### [Overview](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Functions-and-API)
 
-[Ultimate-Post-Types](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Ultimate-Post-Types)
+#### [Using field values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values)
 
-[Fields](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Fields)
+#### [Datastores](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Datastores)
 
-[Options-Page](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Options-Page)
+#### [Class structure and logic](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Class-structure-and-logic)
 
-[Locations](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations)
+## Tutorials
+
+#### [Adding a filter to the Object field](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-a-filter-to-the-Object-field)
+
+#### [Creating a custom widget](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-custom-widget)
 

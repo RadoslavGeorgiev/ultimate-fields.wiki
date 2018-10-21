@@ -1,93 +1,82 @@
-## Purpose
+__Quick start__
 
-The Sidebar field allows your users to select a sidebar.
+- [Creating fields and using their values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Quick-start)
+- [Installation](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installation)
+- [Installing Ultimate Fields Pro](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installing-Ultimate-Fields-Pro)
+- [Administration interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface)
+- [Using the PHP API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API)
+- [Container Settings](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings)
 
-By default the Sidebar field allows the selection of an existing sidebar through an HTML `<select>` element. You can however choose to enter editable Mode. Then the field will allow users to create new sidebars directly in it and will register those sidebars automatically.
+__Locations__
 
-![sidebar-field](images/sidebar-field.png)
+- [Overview & Usage](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations)
+- [Post Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Post-Type)
+- [Options Page](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Options-Page)
+- [Taxonomy](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Taxonomy)
+- [Comment](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Comment)
+- [User](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/User)
+- [Widget](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Widget)
+- [Shortcode](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Shortcode)
+- [Menu Item](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Menu-Item)
+- [Attachment](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Attachment)
+- [Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Customizer)
 
-## Settings
+__Fields__
 
-In normal mode there are no additional settings for the field. The settings below are only applied in editable mode.
+- [Fields](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Fields)
+- [Text](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Text)
+- [Textarea](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Textarea)
+- [WYSIWYG](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WYSIWYG)
+- [Password](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Password)
+- [Checkbox](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Checkbox)
+- [Select](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Select)
+- [Multiselect](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Multiselect)
+- [Image Select](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Image-Select)
+- [File](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/File)
+- [Image](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Image)
+- [Audio](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Audio)
+- [Video](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Video)
+- [Gallery](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Gallery)
+- [WP Object](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object)
+- [WP Objects](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Objects)
+- [Link](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Link)
+- [Date](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Date)
+- [DateTime](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/DateTime)
+- [Time](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Time)
+- [Color](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Color)
+- [Font](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Font)
+- [Icon](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Icon)
+- [Map](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Map)
+- [Embed](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Embed)
+- [Number](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Number)
+- [Sidebar](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Sidebar)
+- [Complex](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Complex)
+- [Repeater](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Repeater)
+- [Layout](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Layout)
+- [Section](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Section)
+- [Tab](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Tab)
+- [Message](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Message)
 
-### Editable mode
+__Features__
 
-In the interface, check the checkbox of the "Editable" field.
+- [Adding fields to the Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer)
+- [Conditional Logic](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Conditional-Logic)
+- [Front-End Forms](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Front-End-Forms)
+- [Administration columns](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-columns)
+- [Import and Export](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Import-and-Export)
+- [REST API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/REST-API)
+- [JSON Synchronization](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/JSON-Synchronization)
+- [Yoast SEO](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Yoast-SEO)
 
-In PHP, use the `make_editable` method of the field:
+__Functions and API__
 
-```php
-Field::create( 'sidebar', 'page_sidebar' )->make_editable()
-```
+- [Overview](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Functions-and-API)
+- [Using field values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values)
+- [Datastores](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Datastores)
+- [Class structure and logic](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Class-structure-and-logic)
 
-### Storage
+__Tutorials__
 
-The Sidebar field always saves the ID of the chosen sidebar as its value.
-
-When a new sidebar is created, it will be stored in an [option](https://codex.wordpress.org/Options_API), which is autoloaded. This allows the field to automatically register all custom sidebars without having to crawl any additional meta tables and virtually without any additional database queries.
-
-The name of the option is `uf_sidebars_{$field_name}` with `{$field_name}` being replaced by the name of a field. This means that if you have created multiple editable sidebar fields with the same name, all of them will display the same options.
-
-Let's examine this setup:
-
-```php
-<?php
-use Ultimate_Fields\Container;
-use Ultimate_Fields\Field;
-
-Container::create( 'theme-options' )
-    ->add_location( 'options' )
-    ->add_fields(array(
-        Field::create( 'sidebar', 'page_sidebar', 'Default sidebar for pages' )
-            ->make_editable()
-    ));
-
-Container::create( 'page-settings' )
-    ->add_location( 'post_type', 'page' )
-    ->add_fields(array(
-        Field::create( 'sidebar', 'page_sidebar', 'Page Sidebar' )
-            ->make_editable()
-    ));
-```
-
-Here we are creating two containers, both of which use a sidebar field __that uses the same name__. 
-
-The first container is an options page, which allows users to select a default sidebar to use for pages. The second one allows the individual creation/selection of sidebars on per-page basis.
-
-Even though the containers are displayed in completely different contexts, their options will be the same. This means that if a user creates a "News Page Sidebar" within a page, it will appear as an option in the field on the Theme Options page. And here is the tricky part: If the page gets deleted, the sidebar will still exist. If you need to delete it, you will have to open the "Theme Options" page and delete it from the field there.
-
-### Arguments
-
-Once you make a Sidebar field editable in the interface, you will be presented with an additional field called "Arguments". It allows you to adjust the arguments for the [`register_sidebar()`](https://codex.wordpress.org/Function_Reference/register_sidebar) function, which will be used to register new sidebar.
-
-In PHP, please use the `set_sidebar_args( $args )` method. You can provide only the arguments, which you need to customize.
-
-```php
-Field::create( 'sidebar', 'page_sidebar' )
-    ->make_editable()
-    ->set_sidebar_args(array(
-        'before_widget' => '<li id="%1$s" class="widget %2$s">',
-		'after_widget'  => '</li>',    
-    ))
-```
-
-## Usage
-
-Using the sidebar field in combination with `get_value` or `get_sub_value` will return a string, which is the sidebar ID. You can use it in combination with `dynamic_sidebar` to display the sidebar.
-
-Using `the_value` or `the_sub_value` will directly display the chosen sidebar.
-
-```php
-<?php
-// Display manually
-$sidebar = get_value( 'custom_page_sidebar' );
-if( $sidebar ) {
-	dynamic_sidebar( $sidebar );
-} else {
-	dynamic_sidebar( 'default-sidebar' );
-}
-
-// Display automatically
-the_value( 'custom_page_sidebar' );
-```
+- [Adding a filter to the Object field](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-a-filter-to-the-Object-field)
+- [Creating a custom widget](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-custom-widget)
 
