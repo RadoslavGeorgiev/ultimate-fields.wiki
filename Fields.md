@@ -22,7 +22,7 @@ Every field that you create must have some or all of the following settings:
 | __Default value__ | The default value of a field will be presented to editors when they edit an item (or settings) for the first time. Also, when you retrieve the values of fields through functions like `get_value` and `the_value`, you will get the default values of fields even if they have never been saved. | [`set_default_value()`](#set_default_value) |
 | __Description__ | Descriptions extend the function of the label by allowing you to provide longer texts, which describe the purpose of a field. Based on container settings, descriptions might appear both below the label and below the fields' inputs. | [`set_description()`](#set_description) |
 | __Hide label__ | The label of a field may be hidden altogether through this setting. It is useful to hide the label of a field when it is the only field in a container or when the input of a field fully indicates its purpose, like a checkbox. | [`hide_label()`](#hide_label) |
-| __Width__ | In [Grid layout](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings#layout) you can adjust the width of a fields in order to show multiple fields on the same row, next to each-other. | [`set_field_width()`](#set_field_width) |
+| __Width__ | In [Grid layout](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings#layout) you can adjust the width of a fields in order to show multiple fields on the same row, next to each-other. | [`set_width()`](#set_width) |
 | __HTML Attributes__ | You can add all types of HTML attributes to the root element of a field. Please keep in mind that those settings will be applied to the whole field element, rather than its input. | [`set_attr()`](#set_attr) |
 
 ## Creating fields through the interface
@@ -95,7 +95,7 @@ Here are some generic methods of all fields. Please keep in mind that all of tho
 Field::create( 'text', 'subtitle' )
 	->set_default_value( '(no title)' )
 	->set_description( 'The subtitle will only be displayed on the post page.' )
-	->set_field_width( 50 )
+	->set_width( 50 )
 ```
 
 ### Default value
@@ -125,7 +125,7 @@ Hides the label of the field for when the field itself is descriptive enough.
 ### Width
 
 ```php
-set_field_width( float $width )
+set_width( float $width )
 ```
 
 Changes the width of the field in a __grid layout__. `$width` should be a numeric percentage.

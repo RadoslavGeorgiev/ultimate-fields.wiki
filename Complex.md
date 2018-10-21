@@ -46,19 +46,19 @@ use Ultimate_Fields\Field;
 Container::create( 'button_fields' )
 	->add_fields(array(
 		Field::create( 'text', 'text', 'Text' )
-			->set_field_width( 40 ),
+			->set_width( 40 ),
 		Field::create( 'link', 'link', 'Link' )
-			->set_field_width( 60 ),
+			->set_width( 60 ),
 		Field::create( 'select', 'type', 'Type' )
 			->input_type( 'radio' )
 			->set_orientation( 'horizontal' )
-			->set_field_width( 50 )
+			->set_width( 50 )
 			->add_options(array(
 				'standard' => 'Standard',
 				'primary'  => 'Primary'
 			)),
 		Field::create( 'icon', 'icon', 'Icon' )
-			->set_field_width( 50 )
+			->set_width( 50 )
 	));
 
 Container::create( 'teaser' )
