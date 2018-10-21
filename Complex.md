@@ -20,7 +20,7 @@ You add new fields to the Complex field, but you can also load an existing conta
 
 #### Adding new fields
 
-In the interface adding fields is very straight-forward: it works the same way as adding fields to containers. Click "+ Add Field" and follow the instructions [here](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md#fields).
+In the interface adding fields is very straight-forward: it works the same way as adding fields to containers. Click "+ Add Field" and follow the instructions [here](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface#fields).
 
 In PHP you can use the `add_fields` method of the field, which works the same way as that of a container:
 
@@ -106,7 +106,7 @@ Container::create( 'teaser' )
 
 ### Layout
 
-As with [containers](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings.md#layout), you can use both "Grid" and "Rows" as layouts for the fields within a complex field.
+As with [containers](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings#layout), you can use both "Grid" and "Rows" as layouts for the fields within a complex field.
 
 In the interface, simply select the "Layout", which you would like to use.
 
@@ -134,7 +134,7 @@ For this example we assumed that there is a `text` sub-field within a complex fi
 
 ### Array values
 
-When values are saved as an array, their usage is very similar to the one of a [Repeater Field](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Repeater.md#usage)'s values.
+When values are saved as an array, their usage is very similar to the one of a [Repeater Field](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Repeater#usage)'s values.
 
 You have to use the `have_groups` function with the name of the complex field. Then you can use `get_sub_value`, `the_sub_value` and etc.
 

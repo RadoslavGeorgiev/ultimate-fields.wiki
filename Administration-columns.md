@@ -4,9 +4,9 @@
 
 Some of the locations of Ultimate Fields allow you to add additional columns to the listings of the types they are associated with.
 
-- The [Post Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Post-Type.md) location allows you to add columns to post listing screens.
-- The [Taxonomy](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Taxonomy.md) location allows you to add columns to taxonomy lists.
-- The [User](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/User.md) location allows you to add additional columns to user lists.
+- The [Post Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Post-Type) location allows you to add columns to post listing screens.
+- The [Taxonomy](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Taxonomy) location allows you to add columns to taxonomy lists.
+- The [User](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/User) location allows you to add additional columns to user lists.
 
 Adding additional columns to those listings/tables can let users get a better and quicker overview without having to enter idividual editing screens. For example, if you create a new __Event__ post type, it would probably have "Event Start" and "Event End" fields associated with it. Since this is core information about the event, you might want to display it in the table.
 

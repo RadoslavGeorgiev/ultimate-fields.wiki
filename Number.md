@@ -49,5 +49,5 @@ Field::create( 'number', 'animation_speed' )
 
 ## Usage
 
-All [API Functions](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values.md) will return/display a number.
+All [API Functions](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values) will return/display a number.
 

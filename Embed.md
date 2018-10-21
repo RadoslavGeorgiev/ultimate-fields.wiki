@@ -12,7 +12,7 @@ There are no additional settings for this field.
 
 ## Usage
 
-You can use the Embed field in combination with all fields, described on the [Using field values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values.md)page.
+You can use the Embed field in combination with all fields, described on the [Using field values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values)page.
 
 Standard functions (`get_value`, `get_sub_value` and etc.) will return the URL, entered in the field. Using `the_*` functions however, will return the full oEmbed code, associated with the URL:
 

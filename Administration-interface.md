@@ -20,7 +20,7 @@ The Fields box is the place where you can manage the fields in your containers. 
 
 ![sample-fields](images/sample-fields.png)
 
-You can read about all field types and their settings [Fields](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Fields.md) chapter of the documentation. The articles in that chapter describe every single setting and option that you can find while configuring fields in the back-end.
+You can read about all field types and their settings [Fields](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Fields) chapter of the documentation. The articles in that chapter describe every single setting and option that you can find while configuring fields in the back-end.
 
 #### Adding a new field
 
@@ -50,7 +50,7 @@ To add a new location to a container, simply click the type of location that you
 
 ![locations-box](images/locations-box.png)
 
-In this example you can see some of the settings for the *Post Type* location, which can instruct a container to be displayed when posts, pages and custom post types. To see what settings are available and understand them for each location, you can refer to the [Locations](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations.md) chapter.
+In this example you can see some of the settings for the *Post Type* location, which can instruct a container to be displayed when posts, pages and custom post types. To see what settings are available and understand them for each location, you can refer to the [Locations](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations) chapter.
 
 As you can see above, you can associate a container with multiple locations:
 
@@ -61,7 +61,7 @@ As you can see above, you can associate a container with multiple locations:
 
 Containers have different appearance styles, which let you change the way the container looks, the arrangement of the fields inside and to even add a description, which instructs users on how to use the fields within it.
 
-For a detailed explanation of each of those settings, please read the [Container Settings](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings.md) article.
+For a detailed explanation of each of those settings, please read the [Container Settings](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings) article.
 
 ## Storage
 
@@ -76,7 +76,7 @@ If you create a folder named `uf-json` in your theme, the JSON Synchronization 
 1. Faster loading times, because containers will be loaded from the local storage, rather than querying the database.
 2. The possibility to put the JSON files under version control (like GIT and SVN), in order to allow multiple developers to work on the same files without having to migrate the database constantly.
 
-Please read the [JSON Synchronization](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/JSON-Synchronization.md) article in order to understand how the synchronization works.
+Please read the [JSON Synchronization](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/JSON-Synchronization) article in order to understand how the synchronization works.
 
 ### Importing and Exporting
 
@@ -84,11 +84,11 @@ Please read the [JSON Synchronization](https://github.com/RadoslavGeorgiev/ulti
 
 ![import-export-screen](images/import-export-screen.png)
 
-The import/export screen allows you to export your containers and import them back. Both PHP and JSON are supported as export formats. Read the [Import and Export](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Import-and-Export.md) article to read how and why this works.
+The import/export screen allows you to export your containers and import them back. Both PHP and JSON are supported as export formats. Read the [Import and Export](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Import-and-Export) article to read how and why this works.
 
 ## Disabling the interface
 
-As described in [Using the PHP API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API.md) and throughout the whole documentation, everything you can do with the administration interface, you can also do directly with PHP. If you prefer coding your fields, you will not need to use the administration interface at all and you can disable it.
+As described in [Using the PHP API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API) and throughout the whole documentation, everything you can do with the administration interface, you can also do directly with PHP. If you prefer coding your fields, you will not need to use the administration interface at all and you can disable it.
 
 Additionally, if you are using the JSON Synchronization feature, you might want to only enable the interface in your development environment, but not to show it in production.
 

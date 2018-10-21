@@ -52,7 +52,7 @@ Groups are added to a layout field through the `add_group` method. It accepts ei
 - `id` and `args` parameters. In this case the method will create a new group based on the parameters.
 - A `Ultimate_Fields\Container\Layout_Group` object - this would be a group, which has already been initialised.
 
-As the class name suggests, layout groups are containers. Just like with normal containers, you can use both arguments and setters. To read more about this, please read the [Arguments vs. Setters](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings.md#arguments-vs-setters) section of the Container Settings article.
+As the class name suggests, layout groups are containers. Just like with normal containers, you can use both arguments and setters. To read more about this, please read the [Arguments vs. Setters](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings#arguments-vs-setters) section of the Container Settings article.
 
 Groups support the same arguments and setters as standard containers, except for `set_layout` and `add_location`. Additionally, you can use the following options:
 
@@ -154,7 +154,7 @@ Within the template, you can use all avialble field names as local variables. In
 
 ## Usage
 
-The article [Using field values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values.md) explains how to use the values of standard fields. Even though the Layout is also a field, its value consists of the values of its sub-fields, which require a slightly different approach. Before we examine each of those functions individually, let's take a look at an example:
+The article [Using field values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values) explains how to use the values of standard fields. Even though the Layout is also a field, its value consists of the values of its sub-fields, which require a slightly different approach. Before we examine each of those functions individually, let's take a look at an example:
 
 
 

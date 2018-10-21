@@ -11,7 +11,7 @@ The Multiselect field in Ultimate Fields builds on top of the select field while
 
 ## Options
 
-The Multiselect field is based on and extends the [Select Field](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Select.md). Please read that article to learn how to add options to the multiselect field.
+The Multiselect field is based on and extends the [Select Field](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Select). Please read that article to learn how to add options to the multiselect field.
 
 ### Input Type
 

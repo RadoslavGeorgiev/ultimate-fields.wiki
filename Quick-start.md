@@ -11,21 +11,21 @@ In this tutorial, we will create a new container container called "Post Data" an
 > #### Using the PHP API
 > This article explains how to use the interface of Ultimate Fields in the admin to create fields.
 > 
-> If you prefer to define your fields with PHP, the same functionality is also available through the PHP API of the plugin. Please refer to the [Using the PHP API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API.md) article to learn how to do it.
+> If you prefer to define your fields with PHP, the same functionality is also available through the PHP API of the plugin. Please refer to the [Using the PHP API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API) article to learn how to do it.
 
 ## Make sure Ultimate Fields is installed
 
 First things first. None of the steps below will work if the plugin is not installed & activated.
 
-If you have not installed Ultimate Fields or Ultimate Fields Pro yet, please make sure that you follow the instructions at [the Installation page](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installation.md) in order to do it. Ultimate Fields installs like any other plugin, while Ultimate Fields Pro comes as a .zip file.
+If you have not installed Ultimate Fields or Ultimate Fields Pro yet, please make sure that you follow the instructions at [the Installation page](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installation) in order to do it. Ultimate Fields installs like any other plugin, while Ultimate Fields Pro comes as a .zip file.
 
 ## Locate the section in the back-end
 
-The [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md) is the best way to familiarise yourself with the plugin, without having to reference the documentation in the process. To start, locate the "Ultimate Fields" section in the menu of the back-end of your website and click "Add New". You will be presented with a screen, looking like this:
+The [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface) is the best way to familiarise yourself with the plugin, without having to reference the documentation in the process. To start, locate the "Ultimate Fields" section in the menu of the back-end of your website and click "Add New". You will be presented with a screen, looking like this:
 
 ![admin-interface](images/admin-interface.png)
 
-All of the settings in the image are described in [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md), but you should not worry about them right now.
+All of the settings in the image are described in [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface), but you should not worry about them right now.
 
 ## Choose a title
 
@@ -43,7 +43,7 @@ Let's create a simple text field, called "Post Subtitle". We would use the field
 
 So, enter "Post Subtitle" in the "Label" field. Once you remove the focus from the field, the next one, "Name" will be auto-filled with `post_subtitle`. If you need to, you can change the field name, but for now let's leave it like that.
 
-"Type" determines the field type and based on that, the rest of the settings in the editor can change. All other fields and settings are explained in the [Fields](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations.md) chapter.
+"Type" determines the field type and based on that, the rest of the settings in the editor can change. All other fields and settings are explained in the [Fields](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations) chapter.
 
 ## Add a location
 
@@ -65,7 +65,7 @@ If you see the field, it means that your job in the back-end is done.
 
 ## Using field values
 
-We will not cover all functions and ways to display values in the front-end: this will be done in the [Functions and API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Functions-and-API.md) chapter. For now let's just display the value of the field we just created.
+We will not cover all functions and ways to display values in the front-end: this will be done in the [Functions and API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Functions-and-API) chapter. For now let's just display the value of the field we just created.
 
 Assuming that you are using [Twenty Seventeen](https://wordpress.org/themes/twentyseventeen/), the current default theme for WordPress, please open `template-parts/post/content.php`. Around [line 35](https://themes.trac.wordpress.org/browser/twentyseventeen/1.3/template-parts/post/content.php#L35) you will see a call to `the_title()`. On the row after it, add the following code:
 
@@ -88,5 +88,5 @@ Great job! You just learned the basics of:
 
 Ultimate Fields lets you do a lot more than this, but the basics always revolve around the same process.
 
-__Next:__ We recommend that you continue learning Ultimate Fields by getting to know the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md).
+__Next:__ We recommend that you continue learning Ultimate Fields by getting to know the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface).
 

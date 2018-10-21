@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The Link builds on top of the [WP_Object](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object.md) field, which allows editors to select various types of objects. In addition to that, in the Link field, editors may also simply enter a custom URL instead of selecting an object.
+The Link builds on top of the [WP_Object](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object) field, which allows editors to select various types of objects. In addition to that, in the Link field, editors may also simply enter a custom URL instead of selecting an object.
 
 [__Play Preview Video__](images/link-field.mp4)
 
@@ -10,10 +10,10 @@ The Link builds on top of the [WP_Object](https://github.com/RadoslavGeorgiev/ul
 
 The Link field builds on top of the WP Object field, inheriting many of its options:
 
-- [Types](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object.md#types)
-- [Hiding and showing filters](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object.md#hiding-and-showing-filters)
-- [Modifying filters](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object.md#modifying-filters)
-- [Button text](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object.md#button-text)
+- [Types](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object#types)
+- [Hiding and showing filters](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object#hiding-and-showing-filters)
+- [Modifying filters](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object#modifying-filters)
+- [Button text](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object#button-text)
 
 ### Output Format
 

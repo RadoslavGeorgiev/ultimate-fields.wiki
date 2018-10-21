@@ -19,7 +19,7 @@ If you are using the administration interface, you can start by navigating to th
 
 ## Container settings in PHP
 
-If you prefer coding your fields and using the PHP API of Ultimate Fields, please make sure to read the [Using the PHP API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API.md) article first.
+If you prefer coding your fields and using the PHP API of Ultimate Fields, please make sure to read the [Using the PHP API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API) article first.
 
 In that article you can see that containers are always created through the static `create` method of `Ultimate_Fields\Container`. The definition of that method looks like this:
 
@@ -170,7 +170,7 @@ $container->set_style( 'seamless' );
 
 ## Description positioning
 
-Field descriptions are used to explain the purpose of a field to the user and are explained in the [Fields](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Fields.md) chapter.
+Field descriptions are used to explain the purpose of a field to the user and are explained in the [Fields](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Fields) chapter.
 
 By default the description is displayed right after the input of the field, but you can change that through the `set_description_position( $position )` method:
 

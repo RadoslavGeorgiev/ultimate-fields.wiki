@@ -2,7 +2,7 @@
 
 ## Overview
 
-The [Widget location](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Widget.md) only works with existing widgets, but if you want to create a new widget and use the location to add fields to it, it is still fairly easy to do so. In this tutorial we will create a new __Accordion__ widget, which will display a few text areas and allow users to switch between them.
+The [Widget location](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Widget) only works with existing widgets, but if you want to create a new widget and use the location to add fields to it, it is still fairly easy to do so. In this tutorial we will create a new __Accordion__ widget, which will display a few text areas and allow users to switch between them.
 
 The widget has already been implemented as the [accordion-widget](https://github.com/RadoslavGeorgiev/ultimate-fields-showcase-theme/tree/master/modules/accordion-widget) module of the [Showcase theme](https://github.com/RadoslavGeorgiev/ultimate-fields-showcase-theme/).
 

@@ -10,7 +10,7 @@ Ultimate FIelds allows you to add additional fields to all attachment types with
 
 ## Usage through the interface
 
-To add fields to attachments with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md), please follow these steps:
+To add fields to attachments with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface), please follow these steps:
 
 1. If you are not on the "Add Container" screen already, locate the "Ultimate Fields" section in the administration area and click the "Add New" button on the top (next to the "Containers" title).
 2. Locate the "Locations" box.
@@ -32,7 +32,7 @@ public function __construct( $file_types = array() ) {
 > #### File types are an MVIE Rule
 > You can add multiple values and/or exclude values by appending a minus sign in front of them.
 > 
-> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations.md#mvie-rules)
+> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations#mvie-rules)
 
 ### Manual Creation
 
@@ -64,7 +64,7 @@ Container::create( 'attachmentdata' )
 
 ## Data retrival
 
-To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values.md) of fields, associated with the attachment location, you can skip the `$type` parameter for `*_value` functions. You simply need to provide a number (`int`), containing the attachment ID (ex. `get_value( 'copyrights_holder', 10 )`).
+To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values) of fields, associated with the attachment location, you can skip the `$type` parameter for `*_value` functions. You simply need to provide a number (`int`), containing the attachment ID (ex. `get_value( 'copyrights_holder', 10 )`).
 
 The reason that you do not have to specifiy a particular type is that WordPress stores attachments as posts and Ultimate Fields uses the same datastore for both posts and attachments.
 

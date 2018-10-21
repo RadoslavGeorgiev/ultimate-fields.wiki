@@ -4,11 +4,11 @@
 
 It is in the name - fields are the core of Ultimate Fields. The plugin comes with up to 30 field types (including Ultimate Fields and Ultimate Fields Pro) out of the box and they allow you to do everything that you need.
 
-When you create fields, you need to add them to a container, which is the hub that will display them in the right place. Please make sure to read the [Container Settings](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings.md) article in order to understand how to create and set containers up.
+When you create fields, you need to add them to a container, which is the hub that will display them in the right place. Please make sure to read the [Container Settings](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings) article in order to understand how to create and set containers up.
 
 Fields can be created through:
-- __[The Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md)__ allows you to create fields visually in the back-end dashboard.
-- __[The PHP API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API.md)__ lets you directly access the PHP classes and objects of the plugin to quickly create and setup fields.
+- __[The Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface)__ allows you to create fields visually in the back-end dashboard.
+- __[The PHP API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API)__ lets you directly access the PHP classes and objects of the plugin to quickly create and setup fields.
 
 All settings, described below will be applicable for both methods.
 
@@ -24,12 +24,12 @@ Every field that you create must have some or all of the following settings:
 | __Default value__ | The default value of a field will be presented to editors when they edit an item (or settings) for the first time. Also, when you retrieve the values of fields through functions like `get_value` and `the_value`, you will get the default values of fields even if they have never been saved. | [`set_default_value()`](#set_default_value) |
 | __Description__ | Descriptions extend the function of the label by allowing you to provide longer texts, which describe the purpose of a field. Based on container settings, descriptions might appear both below the label and below the fields' inputs. | [`set_description()`](#set_description) |
 | __Hide label__ | The label of a field may be hidden altogether through this setting. It is useful to hide the label of a field when it is the only field in a container or when the input of a field fully indicates its purpose, like a checkbox. | [`hide_label()`](#hide_label) |
-| __Width__ | In [Grid layout](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings.md#layout) you can adjust the width of a fields in order to show multiple fields on the same row, next to each-other. | [`set_field_width()`](#set_field_width) |
+| __Width__ | In [Grid layout](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings#layout) you can adjust the width of a fields in order to show multiple fields on the same row, next to each-other. | [`set_field_width()`](#set_field_width) |
 | __HTML Attributes__ | You can add all types of HTML attributes to the root element of a field. Please keep in mind that those settings will be applied to the whole field element, rather than its input. | [`set_attr()`](#set_attr) |
 
 ## Creating fields through the interface
 
-Please start by reading the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md#fields) article and specifically its [Fields](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md#fields) section.
+Please start by reading the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface#fields) article and specifically its [Fields](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface#fields) section.
 
 Once you click the __+Add field__ button to create a new field or you click an existing field, which you want to edit, you will be presented with a popup, looking like this:
 
@@ -57,7 +57,7 @@ Before you proceed with this article, it is important for you to understand:
 - The `uf.init` action
 - How to create a container
 
-If are not familiar with one or more of those points, please read [Using the PHP API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API.md).
+If are not familiar with one or more of those points, please read [Using the PHP API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API).
 
 Fields are created through the static `create` method of the `Ultimate_Fields\Field` class:
 
@@ -233,7 +233,7 @@ Field::create( 'text', 'name' )
 
 #### Escaping
 
-Even though (and if) sanitization is done when saving a field, values must always be escaped before being displayed. There are [various functions](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values.md) in Ultimate Fields, which give you access to fields' data.
+Even though (and if) sanitization is done when saving a field, values must always be escaped before being displayed. There are [various functions](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values) in Ultimate Fields, which give you access to fields' data.
 
 - All functions, which include "the" in their name __will__ escape values before displaying/returning them. Those include `the_value`, `get_the_value`, `the_sub_value` and `get_the_sub_value`.
 - All functions, which do not include "the" in their name __will not__ escape values. Those include `get_value` and `get_sub_value`.
@@ -248,7 +248,7 @@ If you are using a "the" function, you can rely on Ultimate Fields for escaping 
 
 Conditional Logic allows you to hide and show fields based on the values of other fields in the same context.
 
-Because of the complexity of the topic, it has been isolated in the [Conditional Logic](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Conditional-Logic.md) article.
+Because of the complexity of the topic, it has been isolated in the [Conditional Logic](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Conditional-Logic) article.
 
 ## Output settings
 

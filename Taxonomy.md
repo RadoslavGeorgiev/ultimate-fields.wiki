@@ -10,7 +10,7 @@ The __Taxonomy__ location allows you to associate containers with taxonomy creat
 
 ## Usage through the interface
 
-To add fields to a taxonomy with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md), please follow these steps:
+To add fields to a taxonomy with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface), please follow these steps:
 
 1. If you are not on the "Add Container" screen already, locate the "Ultimate Fields" section in the administration area and click the "Add New" button on the top (next to the "Containers" title).
 2. Locate the "Locations" box.
@@ -73,7 +73,7 @@ This method allows you to use method chaining and shortens the syntax, in order 
 
 ## Data retrival
 
-To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values.md) of fields, associated with the Taxonomy location, `$type` parameter of all `*_value` functions should have the `"term_XX"` format with `XX` representing the ID of the term. You could also replace `term` with the particular taxonomy (ex. `category`), but normally your code is more readable when simply using the `term` keyword.
+To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values) of fields, associated with the Taxonomy location, `$type` parameter of all `*_value` functions should have the `"term_XX"` format with `XX` representing the ID of the term. You could also replace `term` with the particular taxonomy (ex. `category`), but normally your code is more readable when simply using the `term` keyword.
 
 Examples:
 
@@ -134,7 +134,7 @@ You will automatically see a __Levels__ field once you have selected a hierarchi
 > #### Levels are an MVIE Rule
 > You can add multiple values and/or exclude values by appending a minus sign in front of them.
 > 
-> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations.md#mvie-rules)
+> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations#mvie-rules)
 
 #### in PHP
 
@@ -167,7 +167,7 @@ select "Show the container based on a particular term(s)" in the __Location type
 > #### Terms and parents are an MVIE Rule
 > You can add multiple values and/or exclude values by appending a minus sign in front of them.
 > 
-> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations.md#mvie-rules)
+> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations#mvie-rules)
 
 #### In PHP
 
@@ -201,7 +201,7 @@ $container->add_location( $location );
 
 Ultimate FIelds can display containers as sections in the Customizer for various locations and the Taxonomy location is one of them.
 
-Please read the [Adding fields to the Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer.md) article in order to learn how to display taxonomy fields in the cutomizer and to use their values afterwards.
+Please read the [Adding fields to the Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer) article in order to learn how to display taxonomy fields in the cutomizer and to use their values afterwards.
 
 ## Usage with the REST API
 
@@ -209,9 +209,9 @@ Please read the [Adding fields to the Customizer](https://github.com/RadoslavGeo
 you need to go the "REST API" tab and select which fields you want to include. You can also select if those fields are editable or not.
 
 ### In PHP
-Please read the [REST API section](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings.md#rest-api) section of the Container Settings article, as the REST functionality is directly controlled in containers.
+Please read the [REST API section](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings#rest-api) section of the Container Settings article, as the REST functionality is directly controlled in containers.
 
 ## Administration columns
 
-The Taxonomy location supports [Administration Columns](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-columns.md). Click the link to learn how to use them.
+The Taxonomy location supports [Administration Columns](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-columns). Click the link to learn how to use them.
 

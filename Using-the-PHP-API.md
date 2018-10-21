@@ -2,12 +2,12 @@
 
 ## Overview
 
-In Ultimate Fields you can create a container and add fields to it both through the [administration interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md) (the "Ultimate Fields" section in the back-end) and through the PHP API.
+In Ultimate Fields you can create a container and add fields to it both through the [administration interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface) (the "Ultimate Fields" section in the back-end) and through the PHP API.
 
-The PHP API allows you to create and setup your containers and fields by using PHP functions and classes, but without having to use the [administration interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md) at all. If you choose to use it, you can experience various performance and portability benefits.
+The PHP API allows you to create and setup your containers and fields by using PHP functions and classes, but without having to use the [administration interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface) at all. If you choose to use it, you can experience various performance and portability benefits.
 
 > #### Important
-> This article explains how to use the API to create fields. __[Using field values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values.md)__ is about using field values in the front-end.
+> This article explains how to use the API to create fields. __[Using field values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values)__ is about using field values in the front-end.
 
 ## Workflow
 
@@ -112,20 +112,20 @@ Container::create( 'my_container' )
 
 ## Adding locations
 
-[Locations](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations.md) can be added to containers through the `add_location` method, like this:
+[Locations](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations) can be added to containers through the `add_location` method, like this:
 
 ```php
 $container->add_location( 'post_type', 'post' [, $args = array() ]);
 ```
 What `add_location` does is to locate the needed location class, used in the first parameter, and initialize it with the rest of the parameters, given to the method. If you instantiate a location by yourself, you can directly pass it to the method.
 
-A more detailed explanation of the way to use and manipulate locations, check out the [Locations](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations.md) article.
+A more detailed explanation of the way to use and manipulate locations, check out the [Locations](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations) article.
 
 ## Adding fields
 
 Fields can be added to containers through the `add_field` and `add_fields` methods.
 
-> The [Fields](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Fields.md) chapter describes all possible types of fields and their methods.
+> The [Fields](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Fields) chapter describes all possible types of fields and their methods.
 
 Fields can be created through the `create` method of the `Field` class. It receives the field type as a first parameter (ex. `text`) and its name as the second parameter.
 

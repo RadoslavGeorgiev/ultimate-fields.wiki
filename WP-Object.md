@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The WP Object field is one of the most powerful fields in Ultimate Fields. It allows users to select an object from a variety of available types. It is also extended by the [WP Objects Field](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Objects.md), which allows the selection of multiple objects simultaneously.
+The WP Object field is one of the most powerful fields in Ultimate Fields. It allows users to select an object from a variety of available types. It is also extended by the [WP Objects Field](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Objects), which allows the selection of multiple objects simultaneously.
 
 [__Play Preview Video__](images/object-field-2.mp4)
 
@@ -110,7 +110,7 @@ $args = apply_filters( 'uf.object.<type_slug>.args', $args, $this, $filters, $ty
 
 Once a user has choosen an options in the filter, here you can actually parse the option and update the arguments for the used function (`get_posts` and etc.). 
 
-Please read the [Adding a filter to the Object field](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-a-filter-to-the-Object-field.md) tutorial to see how to add a new filter to the Object field.
+Please read the [Adding a filter to the Object field](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-a-filter-to-the-Object-field) tutorial to see how to add a new filter to the Object field.
 
 ### Button text
 

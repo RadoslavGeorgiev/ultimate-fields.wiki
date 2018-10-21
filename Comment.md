@@ -8,7 +8,7 @@ Ultimate Fields allows you to add additional fields to your comments.
 
 ## Usage through the interface
 
-To add fields to comments with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md), please follow these steps:
+To add fields to comments with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface), please follow these steps:
 
 1. If you are not on the "Add Container" screen already, locate the "Ultimate Fields" section in the administration area and click the "Add New" button on the top (next to the "Containers" title).
 2. Locate the "Locations" box.
@@ -67,7 +67,7 @@ This method allows you to use method chaining and shortens the syntax, in order 
 
 ## Data retrival
 
-To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values.md) of fields, associated with the Comment location, `$type` parameter of all `*_value` functions should have the `"comment_XX"` format with `XX` representing the ID of the comment.
+To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values) of fields, associated with the Comment location, `$type` parameter of all `*_value` functions should have the `"comment_XX"` format with `XX` representing the ID of the comment.
 
 Examples:
 
@@ -122,5 +122,5 @@ $container->add_location( 'comment', array(
 you need to go the "REST API" tab and select which fields you want to include. You can also select if those fields are editable or not.
 
 ### In PHP
-Please read the [REST API section](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings.md#rest-api) section of the Container Settings article, as the REST functionality is directly controlled in containers.
+Please read the [REST API section](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings#rest-api) section of the Container Settings article, as the REST functionality is directly controlled in containers.
 

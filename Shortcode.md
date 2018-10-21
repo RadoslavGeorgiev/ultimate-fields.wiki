@@ -14,7 +14,7 @@ As you can see, the plugin adds zero to no additional UI. The shortcode is simpl
 
 ## Usage through the interface
 
-To add fields to users with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md), please follow these steps:
+To add fields to users with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface), please follow these steps:
 
 1. If you are not on the "Add Container" screen already, locate the "Ultimate Fields" section in the administration area and click the "Add New" button on the top (next to the "Containers" title).
 2. Locate the "Locations" box.
@@ -68,7 +68,7 @@ This method allows you to use method chaining and shortens the syntax, in order 
 
 ## Data retrival
 
-To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values.md) of fields, associated with the Shortcode location, `$type` parameter of all `*_value` functions should be `"shortcode"`. This will automatically link the functions with the currently displayed shortcode.
+To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values) of fields, associated with the Shortcode location, `$type` parameter of all `*_value` functions should be `"shortcode"`. This will automatically link the functions with the currently displayed shortcode.
 
 Examples:
 

@@ -4,7 +4,7 @@
 
 [Post Types](https://codex.wordpress.org/Post_Types) are one of the main data types in WordPress and the "Post Type" location allows you to associate fields with them. If you are not familiar with post types, please read the [Codex Article](https://codex.wordpress.org/Post_Types) about them. Some of the built-in examples for post types in WordPress include Pages and Posts.
 
-[Custom Post Types](https://codex.wordpress.org/Post_Types#Custom_Post_Types) mimic the functionality of the build-in post types, but allow developers to register their own data types. If you are interested in creating additional custom post types, you can check [Ultimate Post Types](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Ultimate-Post-Types.md). It is an add-on of Ultimate Fields, which allows you to create post types through the WordPress administration area.
+[Custom Post Types](https://codex.wordpress.org/Post_Types#Custom_Post_Types) mimic the functionality of the build-in post types, but allow developers to register their own data types. If you are interested in creating additional custom post types, you can check [Ultimate Post Types](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Ultimate-Post-Types). It is an add-on of Ultimate Fields, which allows you to create post types through the WordPress administration area.
 
 When you associate a container with a post type, you will get an additional meta box on the editing screen of that post type, similar to the "Categories", "Tags" and other built-in boxes. In some descriptions below, mentioning "Meta Box" will refer to a post type-associated container.
 
@@ -12,7 +12,7 @@ When you associate a container with a post type, you will get an additional meta
 
 ## Usage through the interface
 
-To add fields to a post type with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md), please follow these steps:
+To add fields to a post type with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface), please follow these steps:
 
 1. If you are not on the "Add Container" screen already, locate the "Ultimate Fields" section in the administration area and click the "Add New" button on the top (next to the "Containers" title).
 2. Locate the "Locations" box.
@@ -70,7 +70,7 @@ This method allows you to use method chaining and shortens the syntax, in order 
 
 ## Data retrival
 
-To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values.md) of fields, associated with the Post Type location, you can use the following formats of the `$type` parameter of all `*_value` functions:
+To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values) of fields, associated with the Post Type location, you can use the following formats of the `$type` parameter of all `*_value` functions:
 
 - Empty (`null`) will attempt to load a value, associated with the current post. Please make sure that you have already called `the_post()` first, otherwise Ultimate Fields might not be able to locate the needed post (ex. `get_value( 'subtitle' )`).
 - A number (`int`), containing the post ID (ex. `get_value( 'subtitle', 5 )`)
@@ -120,7 +120,7 @@ If you need to use the default template, simly use `"default"` as the file name.
 > #### Templates are an MVIE Rule
 > You can add multiple values and/or exclude values by appending a minus sign in front of them.
 > 
-> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations.md#mvie-rules)
+> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations#mvie-rules)
 
 ```php
 // Argument
@@ -150,7 +150,7 @@ you can either pass the taxonomy's slug as an argument in the `$args` array or c
 > #### Terms are an MVIE Rule
 > You can add multiple values and/or exclude values by appending a minus sign in front of them.
 > 
-> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations.md#mvie-rules)
+> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations#mvie-rules)
 
 Examples:
 
@@ -190,7 +190,7 @@ you can either use the `levels` parameter in the arguments array or use the `set
 > #### Levels are an MVIE Rule
 > You can add multiple values and/or exclude values by appending a minus sign in front of them.
 > 
-> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations.md#mvie-rules)
+> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations#mvie-rules)
 
 ```php
 // Argument: Hide on top-level pages
@@ -216,7 +216,7 @@ you can either use the `post_formats` argument or call the `set_post_formats` me
 > #### Post formats are an MVIE Rule
 > You can add multiple values and/or exclude values by appending a minus sign in front of them.
 > 
-> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations.md#mvie-rules)
+> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations#mvie-rules)
 
 ```php
 // Argument: Hide on quotes and videos
@@ -247,7 +247,7 @@ you can use:
 > #### Post IDs and parents are MVIE rules
 > You can add multiple values and/or exclude values by appending a minus sign in front of them.
 > 
-> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations.md#mvie-rules)
+> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations#mvie-rules)
 
 ```php
 // Use the argument to show only on the post with ID 1
@@ -301,7 +301,7 @@ $location->set_priority( 'advanced' );
 
 ## Adding fields to the customizer
 
-The post type location is amongst the supported locations in the customizer. Please read the [Adding fields to the Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer.md) article to learn how to do it.
+The post type location is amongst the supported locations in the customizer. Please read the [Adding fields to the Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer) article to learn how to do it.
 
 ## Usage with the REST API
 
@@ -309,9 +309,9 @@ The post type location is amongst the supported locations in the customizer. Ple
 you need to go the "REST API" tab and select which fields you want to include. You can also select if those fields are editable or not.
 
 ### In PHP
-Please read the [REST API section](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings.md#rest-api) section of the Container Settings article, as the REST functionality is directly controlled in containers.
+Please read the [REST API section](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings#rest-api) section of the Container Settings article, as the REST functionality is directly controlled in containers.
 
 ## Adding administration columns
 
-The Post Type location supports [Administration Columns](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-columns.md). Click the link to learn how to use them.
+The Post Type location supports [Administration Columns](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-columns). Click the link to learn how to use them.
 

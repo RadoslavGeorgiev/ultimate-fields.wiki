@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The WP Objects field extends the [WP Object](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object.md) field by allowing editors to select more than one object.
+The WP Objects field extends the [WP Object](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object) field by allowing editors to select more than one object.
 
 
 [__Play Preview Video__](images/objects-field.mp4)
@@ -11,11 +11,11 @@ The WP Objects field extends the [WP Object](https://github.com/RadoslavGeorgiev
 
 The WP Objects field builds on top of the WP Object field, inheriting all of its options:
 
-- [Types](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object.md#types)
-- [Hiding and showing filters](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object.md#hiding-and-showing-filters)
-- [Modifying filters](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object.md#modifying-filters)
-- [Button text](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object.md#button-text)
-- [Output Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object.md#output-type)
+- [Types](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object#types)
+- [Hiding and showing filters](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object#hiding-and-showing-filters)
+- [Modifying filters](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object#modifying-filters)
+- [Button text](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object#button-text)
+- [Output Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object#output-type)
 
 ### Maximum amount of items
 
@@ -29,7 +29,7 @@ Field::create( 'wp_objects', 'related_posts' )->set_max( 5 )
 
 ### Output Format
 
-In addition to the [Output Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object.md#output-type) setting, which defines how to handle every individual item, the Objects field also has the "Output Format" setting:
+In addition to the [Output Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/WP-Object#output-type) setting, which defines how to handle every individual item, the Objects field also has the "Output Format" setting:
 
 - Separate the values with commas (`comma`)
 - Ordered list (`ordered`)

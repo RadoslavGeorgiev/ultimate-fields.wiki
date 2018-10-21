@@ -4,7 +4,7 @@
 
 Sometimes when using WordPress, you need to add some additional global website settings. In those cases you need to create a new settings page, where your users adjut their preferences.
 
-> The Customizer is a new feature of WordPress, which allows users to change their options with a live preview. If you want to add options there, please read about the [Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Customizer.md) location.
+> The Customizer is a new feature of WordPress, which allows users to change their options with a live preview. If you want to add options there, please read about the [Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Customizer) location.
 
 The Options Page in Ultimate Fields creates a new settings page and allows you to put it anywhere in the administration menu. The name "Options Page", rather than "Settings Page" comes from the fact that WordPress stores those settings as "options", which are accessible through the [Options API](https://codex.wordpress.org/Options_API).
 
@@ -16,7 +16,7 @@ The "Options Page" location allows you to associate a container with an options 
 
 ## Usage through the interface
 
-To add fields to an options page with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md), please follow these steps:
+To add fields to an options page with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface), please follow these steps:
 
 1. If you are not on the "Add Container" screen already, locate the "Ultimate Fields" section in the administration area and click the "Add New" button on the top (next to the "Containers" title).
 2. Locate the "Locations" box.
@@ -189,7 +189,7 @@ $page->set_capability( 'publish_posts' );
 
 ## Data Retrival
 
-To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values.md) of fields, associated with an options page, you should use `option` as the `$type` parameter of all `*_value` functions:
+To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values) of fields, associated with an options page, you should use `option` as the `$type` parameter of all `*_value` functions:
 
 ```php
 <?php if( 'plain_text' == get_value( 'logo_type', 'option' ) ) {
@@ -203,7 +203,7 @@ To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wik
 
 The Options Page location is supported in the customizer.
 
-Please read the [Adding fields to the Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer.md) article to learn how to add options pages to the customizer and use their values.
+Please read the [Adding fields to the Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer) article to learn how to add options pages to the customizer and use their values.
 
 ## Usage with the REST API
 
@@ -211,5 +211,5 @@ Please read the [Adding fields to the Customizer](https://github.com/RadoslavGeo
 you need to go the "REST API" tab and select which fields you want to include. You can also select if those fields are editable or not.
 
 ### In PHP
-Please read the [REST API section](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings.md#rest-api) section of the Container Settings article, as the REST functionality is directly controlled in containers.
+Please read the [REST API section](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings#rest-api) section of the Container Settings article, as the REST functionality is directly controlled in containers.
 

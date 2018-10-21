@@ -196,7 +196,7 @@ When locations receive an `$args` parameter, those arguments are parsed by it an
 
 Most of the additional rules, available in locations, can have several options and each of them can both include and exclude a value.
 
-Let's use the [Templates](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Post-Type.md#templates) of the [Post Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Post-Type.md) location as an example. A theme can have multiple templates and your logic might want to treat them in separate ways:
+Let's use the [Templates](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Post-Type#templates) of the [Post Type](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Post-Type) location as an example. A theme can have multiple templates and your logic might want to treat them in separate ways:
 
 1. Show fields on a particular template
 2. Show fields on multiple templates
@@ -237,7 +237,7 @@ Each MVIE rule will have a notice next to its description in the documentation, 
 
 ### Overview
 
-The [Class structure and logic](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Class-structure-and-logic.md) article explains in details how locations and containers actually connect to WordPress.
+The [Class structure and logic](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Class-structure-and-logic) article explains in details how locations and containers actually connect to WordPress.
 
 A single container may have multiple, completely separate locations, but it might also have several very similar locations. Check this container for example:
 
@@ -264,7 +264,7 @@ As a high-level generalization, here is what controllers do:
 - When saving, the validation process for a whole screen is initiated by controllers, meaning that all containers must report that their data is valid before any of them can save it.
 - Ensures that multiple fields with the same names cannot be used within the same context.
 - Manages admin columns.
-- During database read-write operations, link containers to the proper [datastore](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Datastores.md).
+- During database read-write operations, link containers to the proper [datastore](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Datastores).
 
 To understand how controllers work, take a look at the following abstraction:
 

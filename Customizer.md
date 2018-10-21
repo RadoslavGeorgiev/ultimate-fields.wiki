@@ -2,13 +2,13 @@
 
 ## Intro
 
-Ultimate fields makes [Adding fields to the Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer.md) a piece of cake. Multiple locations in the plugin can not only show their fields in a standard place (ex. a meta box for the Post Type location), but can also display those fields in the customizer.
+Ultimate fields makes [Adding fields to the Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer) a piece of cake. Multiple locations in the plugin can not only show their fields in a standard place (ex. a meta box for the Post Type location), but can also display those fields in the customizer.
 
 The __Customizer__ location allows you to add custom fields solely to the customizer without showing them anywhere else in the dashboard.
 
 ## Usage through the Interface
 
-To add fields to the customizer with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md), please follow these steps:
+To add fields to the customizer with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface), please follow these steps:
 
 1. If you are not on the "Add Container" screen already, locate the "Ultimate Fields" section in the administration area and click the "Add New" button on the top (next to the "Containers" title).
 2. Locate the "Locations" box.
@@ -58,7 +58,7 @@ Container::create( 'theme-colors' )
 
 ## Data retrival
 
-To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values.md) of fields, associated with the Customizr location, `$type` parameter of all `*_value` functions should be `"option"`.
+To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values) of fields, associated with the Customizr location, `$type` parameter of all `*_value` functions should be `"option"`.
 
 Examples:
 
@@ -67,7 +67,7 @@ Examples:
 $background_color = get_option( 'background_color' );
 ```
 
-Please read [Adding fields to the Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer.md) to learn how to dynamically change values within the customizer preview without refresing the page.
+Please read [Adding fields to the Customizer](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer) to learn how to dynamically change values within the customizer preview without refresing the page.
 
 ## Options
 
@@ -96,5 +96,5 @@ $location->set_priority( 200 );
 
 ### PostMessage Fields
 
-Please read the [Displaying data in the front-end](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer.md#displaying-data-in-the-front-end) section to see what PostMessage fields are and how to use them.
+Please read the [Displaying data in the front-end](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Adding-fields-to-the-Customizer#displaying-data-in-the-front-end) section to see what PostMessage fields are and how to use them.
 

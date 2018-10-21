@@ -7,11 +7,11 @@ Widgets in WordPress allow you to populate sidebars in order to display similarl
 The Widget location of Ultimate Fields associates a container with one or more widgets.
 
 > #### Ultimate Fields does not create new widgets automatically
-> This location only works with existing widgets. If you are looking to create a new widget, please follow the simple steps from the [Creating a custom widget](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-custom-widget.md) tutorial.
+> This location only works with existing widgets. If you are looking to create a new widget, please follow the simple steps from the [Creating a custom widget](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Creating-a-custom-widget) tutorial.
 
 ## Usage through the interface
 
-To add fields to users with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md), please follow these steps:
+To add fields to users with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface), please follow these steps:
 
 1. If you are not on the "Add Container" screen already, locate the "Ultimate Fields" section in the administration area and click the "Add New" button on the top (next to the "Containers" title).
 2. Locate the "Locations" box.
@@ -68,7 +68,7 @@ This method allows you to use method chaining and shortens the syntax, in order 
 
 ## Data retrival
 
-To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values.md) of fields, associated with the Widget location, `$type` parameter of all `*_value` functions should be `"widget"`. This will automatically link the functions with the current widget.
+To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values) of fields, associated with the Widget location, `$type` parameter of all `*_value` functions should be `"widget"`. This will automatically link the functions with the current widget.
 
 Examples:
 

@@ -14,7 +14,7 @@ The __Menu Item__ location in Ultimate Fields allows you to add additional field
 
 ## Usage through the interface
 
-To add fields to a menu item with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface.md), please follow these steps:
+To add fields to a menu item with the the [Administration Interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface), please follow these steps:
 
 1. If you are not on the "Add Container" screen already, locate the "Ultimate Fields" section in the administration area and click the "Add New" button on the top (next to the "Containers" title).
 2. Locate the "Locations" box.
@@ -68,7 +68,7 @@ This method allows you to use method chaining and shortens the syntax, in order 
 
 ## Data retrival
 
-To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values.md) of fields, associated with the Menu Item location, you can skip the `$type` parameter for `*_value` functions. You simply need to provide a number (`int`), containing the menu item ID (ex. `get_value( 'icon', 10 )`).
+To [retrieve the values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-field-values) of fields, associated with the Menu Item location, you can skip the `$type` parameter for `*_value` functions. You simply need to provide a number (`int`), containing the menu item ID (ex. `get_value( 'icon', 10 )`).
 
 The reason that you do not have to specifiy a particular type is that WordPress stores menu items as posts and Ultimate Fields uses the same datastore for both posts and menu items.
 
@@ -85,7 +85,7 @@ $icon = get_value( 'icon', $menu_item->ID );
 > #### All options below are an MVIE Rule
 > You can add multiple values and/or exclude values by appending a minus sign in front of them.
 > 
-> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations.md#mvie-rules)
+> [Learn more](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Locations#mvie-rules)
 
 ### Theme locations
 
