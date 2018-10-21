@@ -10,10 +10,6 @@ Go all the way from zero to hero: Install Ultimate Fields, create your first con
 
 Ultimate Fields can be installed both as a regular plugin through your dashboard and as a Composer package.
 
-#### [Installing Ultimate Fields Pro](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installing-Ultimate-Fields-Pro)
-
-Purchasing Ultimate Fields Pro entitles you to a license key for automatic updates. Learn how to install and use it.
-
 #### [Administration interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface)
 
 Learn all about the administration interface (UI) of Ultimate FIelds, which allows you to create fields and containers without having code them.

@@ -2,7 +2,6 @@ __Quick start__
 
 - [Creating fields and using their values](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Quick-start)
 - [Installation](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installation)
-- [Installing Ultimate Fields Pro](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installing-Ultimate-Fields-Pro)
 - [Administration interface](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Administration-interface)
 - [Using the PHP API](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Using-the-PHP-API)
 - [Container Settings](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Container-Settings)

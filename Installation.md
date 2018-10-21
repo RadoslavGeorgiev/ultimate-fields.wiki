@@ -2,8 +2,6 @@
 
 
 
-> If you have purchased [Ultimate FIelds Pro](post_23), the process is slightly different. Please read [Installing Ultimate Fields Pro](https://github.com/RadoslavGeorgiev/ultimate-fields/wiki/Installing-Ultimate-Fields-Pro) for that.
-
 The free version of Ultimate Fields is available as a [WordPress.org](https://wordpress.org/) plugin. This means that you can install Ultimate Fields as you would install any other plugin. Just look for "Ultimate Fields" and you will find it.
 
 If you are experiencing issues while installing the plugin, please read the [Managing Plugins](https://codex.wordpress.org/Managing_Plugins) article at WordPress.org
